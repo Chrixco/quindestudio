@@ -1,0 +1,90 @@
+/* Home: a product-tile layout on the studio's two inks.
+   A centred hero, two full-width feature tiles, then a grid of tiles, one per game or app.
+   Tokens only from site.css. */
+
+/* Hero over the hex banner */
+.hm-hero { position: relative; overflow: hidden; text-align: center; padding-block: var(--s7) var(--s6); }
+.hm-hero .banner-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hm-hero .wrap { position: relative; }
+.hm-hero h1 { font-size: clamp(var(--t3), 10vw, var(--t5)); line-height: 0.94; letter-spacing: -0.05em; max-width: 12ch; margin: 0 auto var(--s4); }
+.hm-hero .hm-sub { margin: 0 auto var(--s4); max-width: 32ch; font-size: clamp(var(--t1), 2.2vw, var(--t2)); line-height: 1.35; }
+.hm-hero .btn-row { justify-content: center; }
+.hm-hero .hm-note { margin: var(--s4) auto 0; font-size: var(--t-1); }
+
+/* Tiles */
+.hm-stack { display: grid; gap: var(--s2); padding: var(--s2); background: var(--blue); }
+.hm-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
+.hm-tile {
+  position: relative; overflow: hidden; text-align: center;
+  padding: var(--s6) var(--s4) 0; border-radius: var(--s3);
+  display: flex; flex-direction: column; align-items: center;
+}
+.hm-tile.field-blue { box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.28); }
+.hm-kind { margin: 0 0 var(--s1); font-weight: 700; font-size: var(--t-1); letter-spacing: 0.02em; text-transform: uppercase; }
+.hm-tile h2, .hm-tile h3 { font-size: clamp(var(--t3), 4.4vw, var(--t4)); line-height: 0.98; letter-spacing: -0.045em; margin: 0 0 var(--s2); }
+.hm-tile .hm-lede { margin: 0 auto var(--s3); max-width: 30ch; font-size: var(--t1); line-height: 1.4; }
+.hm-tile .btn-row { justify-content: center; margin-bottom: var(--s2); }
+.hm-tile .btn { min-height: 2.4rem; padding-inline: var(--s3); font-size: var(--t-1); }
+.hm-meta { margin: 0 0 var(--s4); font-size: var(--t-1); }
+.hm-art { margin-top: auto; width: 100%; max-width: 40rem; }
+.hm-art img, .hm-art video { display: block; width: 100%; height: auto; border-radius: var(--s3) var(--s3) 0 0; }
+
+/* The two big tiles */
+.hm-big { padding-top: var(--s7); }
+.hm-big h2 { font-size: clamp(var(--t3), 8vw, var(--t5)); }
+.hm-big .hm-lede { font-size: clamp(var(--t1), 2.4vw, var(--t2)); max-width: 26ch; }
+.hm-big .hm-art { max-width: 64rem; }
+.hm-big .hm-art video, .hm-big .hm-art img { box-shadow: 0 var(--s4) var(--s6) rgb(0 0 0 / 0.22); }
+
+/* Icon tile (an app with an icon but no screenshots yet) */
+.hm-icon { margin: auto 0 var(--s6); width: 9rem; height: 9rem; border-radius: 22.37%; box-shadow: 0 var(--s3) var(--s5) rgb(0 0 0 / 0.22); }
+/* Type tile (no artwork yet) */
+.hm-word { margin: auto 0 var(--s6); font-size: clamp(var(--t4), 9vw, var(--t5)); font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; }
+
+.hm-section-label { padding: var(--s6) 0 var(--s3); text-align: center; }
+.hm-section-label h2 { font-size: clamp(var(--t3), 6vw, var(--t4)); letter-spacing: -0.045em; }
+.hm-section-label p { margin: var(--s2) auto 0; }
+
+/* Studio */
+.hm-studio { padding-block: var(--s7); text-align: center; }
+.hm-studio .statement { margin: 0 auto var(--s6); max-width: 30ch; font-size: clamp(var(--t2), 3.6vw, var(--t3)); line-height: 1.15; letter-spacing: -0.03em; font-weight: 700; }
+.hm-values { list-style: none; padding: 0; margin: 0 auto; max-width: 68rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); text-align: left; }
+.hm-values li { border-top: 2px solid var(--ink); padding-top: var(--s3); }
+.hm-values h3 { margin-bottom: var(--s1); }
+.hm-values p { margin: 0; font-size: var(--t-1); }
+
+/* Contact */
+.hm-contact { padding-block: var(--s7); text-align: center; }
+.hm-contact h2 { font-size: clamp(var(--t3), 8vw, var(--t5)); letter-spacing: -0.05em; margin-bottom: var(--s5); }
+.hm-contact ul { list-style: none; padding: 0; margin: 0 auto; max-width: 60rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
+.hm-contact li { border-top: 2px solid var(--ink); padding-top: var(--s3); }
+.hm-contact h3 { margin-bottom: var(--s1); }
+.hm-contact p { margin: 0 auto; }
+
+/* Reveal (motion.js adds .m-js; nothing hides without it) */
+.m-js [data-reveal] { opacity: 0; transform: translateY(2.125rem); transition: opacity 0.9s cubic-bezier(.2,.8,.2,1), transform 0.9s cubic-bezier(.2,.8,.2,1); }
+.m-js [data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .m-js [data-reveal] { opacity: 1; transform: none; transition: none; }
+}
+
+@media (max-width: 52rem) {
+  .hm-grid { grid-template-columns: minmax(0, 1fr); }
+  .hm-tile { padding-top: var(--s5); }
+  .hm-big { padding-top: var(--s6); }
+  .hm-values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hm-contact ul { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 34rem) { .hm-values { grid-template-columns: minmax(0, 1fr); } }
+
+/* Pause button for loops (same as the GameInventor page) */
+.hm-art { position: relative; }
+.gi-pp { position: absolute; right: var(--s2); bottom: var(--s2); width: 2.75rem; height: 2.75rem; display: grid; place-items: center;
+  border: 0; border-radius: 50%; cursor: pointer; background: rgb(255 255 255 / 0.92); color: var(--blue); box-shadow: 0 2px 8px rgb(0 0 0 / 0.2); }
+.gi-pp svg { width: 1rem; height: 1rem; fill: currentColor; }
+.gi-pp .gi-i-play { display: none; }
+.gi-pp[aria-pressed="true"] .gi-i-play { display: block; }
+.gi-pp[aria-pressed="true"] .gi-i-pause { display: none; }
+.gi-pp[hidden] { display: none; }
+.hm-hero .banner-inner { align-items: center; text-align: center; min-height: min(44rem, 80svh); }
+.hm-hero.banner h1 { margin-inline: auto; }
