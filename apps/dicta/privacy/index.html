@@ -2,116 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dicta privacy policy — Quinde Studio</title>
-<meta name="description" content="Dicta collects no data: no account with us, no server of ours, no ads, no analytics, no tracking. Your voice goes only to Apple's speech recognition, and your transcripts stay on your Mac.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="theme-color" content="#1030ff">
-<meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-title" content="Quinde Studio">
-
-<link rel="canonical" href="https://quindestudio.com/apps/dicta/privacy/">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/assets/favicon-64.png" type="image/png" sizes="64x64">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Quinde Studio">
-<meta property="og:title" content="Dicta privacy policy — Quinde Studio">
-<meta property="og:description" content="Dicta collects no data: no account with us, no server of ours, no ads, no analytics, no tracking. Your voice goes only to Apple's speech recognition, and your transcripts stay on your Mac.">
-<meta property="og:url" content="https://quindestudio.com/apps/dicta/privacy/">
-<meta property="og:image" content="https://quindestudio.com/assets/dicta-icon-512.png">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Dicta privacy policy — Quinde Studio">
-<meta name="twitter:description" content="Dicta collects no data: no account with us, no server of ours, no ads, no analytics, no tracking. Your voice goes only to Apple's speech recognition, and your transcripts stay on your Mac.">
-<link rel="stylesheet" href="/assets/site.css?v=38">
+<title>SayText — Quinde Studio</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=/apps/saytext/privacy/">
+<link rel="canonical" href="https://quindestudio.com/apps/saytext/privacy/">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header field-blue">
-<div class="wrap bar">
-<a class="brand" href="/" aria-label="Quinde Studio, home"><span class="mark" aria-hidden="true"></span><span>Quinde Studio</span></a>
-<nav class="nav" aria-label="Main">
-<ul>
-<li><a href="/#games">Games</a></li>
-<li><a href="/#apps" aria-current="page">Apps</a></li>
-<li><a href="/#studio">Studio</a></li>
-<li><a href="/press/">Press</a></li>
-<li><a href="/support/">Support</a></li>
-</ul>
-</nav>
-</div>
-</header>
-<main id="main">
-<section class="page-head field-blue">
-<div class="wrap">
-<p class="crumb"><a href="/apps/dicta/">Dicta</a></p>
-<h1>Dicta privacy policy</h1>
-<p class="lede">What the Dicta app does with your voice and your words: they stay on your Mac, or with Apple.</p>
-</div>
-</section>
-<section class="section field-white">
-<div class="wrap prose">
-<p class="small muted">Last updated 12 December 2026.</p>
-<h2>In short</h2>
-<p>We, the developer, collect no data. Dicta has no accounts, no servers of ours, no analytics, no advertising, no tracking and no third-party SDKs. Your voice goes only to Apple&rsquo;s speech recognition, and what Dicta keeps stays on your Mac.</p>
-<h2>Your voice</h2>
-<p>While you dictate, the audio from your microphone is sent only to Apple&rsquo;s Speech framework, which is part of macOS. Dicta does not record it to a file or send it anywhere else, and keeps no audio after a dictation ends.</p>
-<ul>
-<li><strong>On macOS 26</strong>, Dicta uses Apple&rsquo;s SpeechAnalyzer, which runs on your Mac. It needs Apple&rsquo;s speech model for your language, which you download yourself from Dicta&rsquo;s Settings; it is a system download from Apple. Until then Dicta uses the method below.</li>
-<li><strong>On earlier versions of macOS</strong>, Dicta uses Apple&rsquo;s SFSpeechRecognizer. When your language supports recognition on the device and Process on device is turned on in Dicta&rsquo;s Settings (it is by default), the audio is recognised on your Mac. If the language doesn&rsquo;t support it, or you turn the setting off, Apple may process the audio on its servers under <a href="https://www.apple.com/legal/privacy/">Apple&rsquo;s privacy policy</a>.</li>
-</ul>
-<p>The words in your custom vocabulary are passed to the recognizer as hints. When Apple processes the audio on its servers, those hints go to Apple with the audio.</p>
-<p>To keep the audio on your Mac, leave Process on device turned on in Dicta&rsquo;s Settings and dictate in a language your Mac recognises on the device, or use macOS 26.</p>
-<h2>Apple Intelligence polish</h2>
-<p>Optional and off by default; part of Dicta Pro on macOS 26. When you turn it on, your transcript is tidied up by Apple&rsquo;s Foundation Models, which run on your Mac. The text is not sent anywhere.</p>
-<h2>What is kept on your Mac</h2>
-<p>Dicta keeps the following only on your Mac, inside the app&rsquo;s own sandbox container. None of it is sent to us or synced anywhere:</p>
-<ul>
-<li><strong>History:</strong> your last 100 transcripts, each with the name of the app it went to. They are kept until you delete them, one at a time or with Delete all in History.</li>
-<li><strong>Settings:</strong> your preferences, shortcuts, custom vocabulary and replacements, and per-app styles.</li>
-<li><strong>Word count:</strong> a weekly count of the words you dictate, for the free plan&rsquo;s limit.</li>
-</ul>
-<p>Uninstalling Dicta removes all of it.</p>
-<h2>The clipboard</h2>
-<p>To insert text, Dicta places it on the clipboard and sends &#8984;V. It reads your clipboard only to save what was there and put it back straight after the paste. That copy is held in memory for less than a second; it is never stored or sent. The text Dicta inserts is marked as transient, so clipboard managers ignore it. If you choose to type character by character instead, the clipboard isn&rsquo;t used.</p>
-<h2>The app you&rsquo;re typing in</h2>
-<p>Dicta notes which app is in front, in memory only, so it knows where to type and which style to use. It isn&rsquo;t stored, except the app&rsquo;s name next to each transcript in History.</p>
-<h2>Purchases</h2>
-<p>Dicta Pro is bought, restored and refunded through the App Store, with your Apple Account; Apple&rsquo;s terms and privacy policy apply. We never receive your payment details or who you are. The app only checks on your Mac whether Dicta Pro is unlocked.</p>
-<h2>Permissions</h2>
-<ul>
-<li><strong>Microphone:</strong> to hear you while you dictate, and only then.</li>
-<li><strong>Speech Recognition:</strong> to turn your voice into text with Apple&rsquo;s Speech framework, as described above.</li>
-<li><strong>Accessibility</strong> (sending keyboard events): to paste or type the text into the app you&rsquo;re using. Dicta uses it only to send keystrokes, not to read what is on your screen. Without it, Dicta copies the text to the clipboard for you to paste.</li>
-</ul>
-<p>You can turn each one off at any time in System Settings &rarr; Privacy &amp; Security &rarr; Microphone, Speech Recognition or Accessibility.</p>
-<h2>Children</h2>
-<p>Dicta collects no data from anyone, so we do not knowingly collect any data from children.</p>
-<h2>Changes and contact</h2>
-<p>We will update this policy when the app changes how it handles data, and show the date of the latest version here. Dicta is made by Christian Corral (Quinde Studio). Privacy questions: <a href="mailto:privacy@quindestudio.com">privacy@quindestudio.com</a>; help with the app: <a href="mailto:support@quindestudio.com">support@quindestudio.com</a>.</p>
-</div>
-</section>
-</main>
-<footer class="site-footer field-blue">
-<div class="wrap foot">
-<div>
-<p><strong>Quinde Studio</strong></p>
-<p>Games and apps.</p>
-<p><a href="mailto:hello@quindestudio.com">hello@quindestudio.com</a></p>
-</div>
-<nav class="foot-nav" aria-label="Footer">
-<ul>
-<li><a href="/press/">Press</a></li>
-<li><a href="/support/">Support</a></li>
-<li><a href="/privacy/">Privacy policy</a></li>
-<li><a href="/terms/">Terms</a></li>
-</ul>
-</nav>
-<p class="fine">&copy; 2026 Christian Corral. Quinde Studio is the studio name of Christian Corral. Apple, iPhone, iPad, Mac, MacBook, iCloud and Game Center are trademarks of Apple Inc. Set in Helvetica Neue and proportioned by the golden ratio.</p>
-</div>
-</footer>
+<p>Dicta is now SayText: <a href="/apps/saytext/privacy/">quindestudio.com/apps/saytext/privacy/</a></p>
 </body>
 </html>
