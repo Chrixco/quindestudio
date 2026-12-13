@@ -1,7 +1,7 @@
 {
   "name": "Quinde Studio",
   "short_name": "Quinde",
-  "description": "Games and apps from Quinde Studio, starting with Word Laddered.",
+  "description": "Games and apps from Quinde Studio.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
