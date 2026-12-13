@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GameInventor: design tabletop games, export them print-ready — Quinde Studio</title>
-<meta name="description" content="GameInventor is a desktop app for designing complete tabletop games, from cards and boards to dice and rulebooks, and exporting them print-ready.">
+<meta name="description" content="GameInventor is a desktop app for designing complete tabletop games: paint the board, design the cards, shape the pieces, write the rules, playtest on a virtual table, and export print-ready files.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; manifest-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#1030ff">
@@ -20,19 +20,25 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Quinde Studio">
 <meta property="og:title" content="GameInventor: design tabletop games, export them print-ready — Quinde Studio">
-<meta property="og:description" content="GameInventor is a desktop app for designing complete tabletop games, from cards and boards to dice and rulebooks, and exporting them print-ready.">
+<meta property="og:description" content="Paint the board, design the cards, shape the pieces, write the rules, playtest, and export print-ready files. A desktop app from Quinde Studio.">
 <meta property="og:url" content="https://quindestudio.com/apps/gameinventor/">
 <meta property="og:image" content="https://quindestudio.com/assets/og-gameinventor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="GameInventor: Design a complete tabletop game, then print it.">
+<meta property="og:video" content="https://quindestudio.com/assets/video/gameinventor/gameinventor-film-1080p.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1920">
+<meta property="og:video:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GameInventor: design tabletop games, export them print-ready — Quinde Studio">
-<meta name="twitter:description" content="GameInventor is a desktop app for designing complete tabletop games, from cards and boards to dice and rulebooks, and exporting them print-ready.">
+<meta name="twitter:description" content="Paint the board, design the cards, shape the pieces, write the rules, playtest, and export print-ready files.">
 <meta name="twitter:image" content="https://quindestudio.com/assets/og-gameinventor.jpg">
 <link rel="stylesheet" href="/assets/site.css?v=38">
+<link rel="stylesheet" href="/assets/gameinventor.css?v=1">
 <script src="/assets/project.js?v=36" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","name":"GameInventor","url":"https://quindestudio.com/apps/gameinventor/","description":"GameInventor is a desktop app for designing complete tabletop games, from cards and boards to dice and rulebooks, and exporting them print-ready.","image":"https://quindestudio.com/assets/og-gameinventor.jpg","author":{"@type":"Organization","name":"Quinde Studio","url":"https://quindestudio.com/"},"@type":"SoftwareApplication","applicationCategory":"DesignApplication","operatingSystem":"macOS, Windows, Linux (planned)"}</script>
+<script src="/assets/gameinventor.js?v=1" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"GameInventor","url":"https://quindestudio.com/apps/gameinventor/","description":"A desktop app for designing complete tabletop games, from cards and boards to pieces and rulebooks, and exporting them print-ready.","image":"https://quindestudio.com/assets/og-gameinventor.jpg","author":{"@type":"Organization","name":"Quinde Studio","url":"https://quindestudio.com/"},"applicationCategory":"DesignApplication","operatingSystem":"macOS, Windows, Linux (planned)"},{"@type":"VideoObject","name":"GameInventor — the film","description":"The real app in use: painting a board, designing cards, pieces in 3D, the rulebook, a playtest, a board split for a 3D printer, and showcase renders.","thumbnailUrl":"https://quindestudio.com/assets/video/gameinventor/gameinventor-film-poster.webp","contentUrl":"https://quindestudio.com/assets/video/gameinventor/gameinventor-film-1080p.mp4","duration":"PT1M23S","uploadDate":"2026-12-13"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,38 +57,170 @@
 </div>
 </header>
 <main id="main">
-<section class="phero field-blue" aria-labelledby="top">
-<div class="wrap phero-grid">
-<div class="phero-text">
+
+<section class="gi-hero field-blue" aria-labelledby="top">
+<div class="wrap">
 <p class="crumb"><a href="/#apps">Apps</a></p>
-<h1 id="top">GameInventor</h1>
-<p class="lede">Design a complete tabletop game, then print it.</p>
-<div class="btn-row"><a class="btn btn--solid" href="mailto:hello@quindestudio.com?subject=GameInventor">Ask about early access</a><a class="btn" href="#try" data-needs-js hidden>Try it</a></div>
+<p class="gi-eyebrow">GameInventor</p>
+<h1 id="top">Design a complete tabletop game. Then print it.</h1>
+<p class="lede">Paint the board, design the cards, shape the pieces, write the rules and playtest it, all in one desktop app. Then export files a printer will accept.</p>
+<div class="btn-row"><a class="btn btn--solid" href="#film">Watch the film</a><a class="btn" href="mailto:hello@quindestudio.com?subject=GameInventor">Ask about early access</a></div>
 <p class="status-line">Desktop app, in development</p>
 </div>
-<figure class="phero-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-1-board-map.webp" data-caption=""><img src="/assets/img/gameinventor-1-board-map.webp" srcset="/assets/img/gameinventor-1-board-map-480.webp 480w, /assets/img/gameinventor-1-board-map-800.webp 800w, /assets/img/gameinventor-1-board-map-1200.webp 1200w, /assets/img/gameinventor-1-board-map-1600.webp 1600w, /assets/img/gameinventor-1-board-map.webp 1920w" sizes="(max-width: 52rem) 100vw, 46rem" alt="GameInventor's board editor: a hex map painted with grass, forest, mountain, water, sand and swamp tiles, with tile blueprints listed on the left." width="1920" height="1080" fetchpriority="high"></a></figure></figure>
-</div>
 </section>
-<nav class="subnav field-blue" aria-label="On this page"><div class="wrap"><ul><li><a href="#about">About</a></li><li><a href="#try" data-needs-js hidden>Design a card</a></li><li><a href="#how2">From idea to print</a></li><li><a href="#features">Features</a></li><li><a href="#more">Under the hood</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
-<section id="about" class="section field-white" aria-labelledby="about-h">
-<div class="wrap split">
-<div class="split-head">
-<h2 id="about-h">About</h2>
 
+<section id="film" class="gi-film field-blue" aria-label="The film">
+<div class="wrap">
+<div class="gi-player" data-film>
+<video controls preload="metadata" playsinline poster="/assets/video/gameinventor/gameinventor-film-poster.webp" width="1920" height="1080" aria-label="GameInventor, the film. 1 minute 23 seconds, with narration; the spoken words are shown on screen.">
+<source src="/assets/video/gameinventor/gameinventor-film-1080p.mp4" type="video/mp4">
+<a href="/assets/video/gameinventor/gameinventor-film-1080p.mp4">Download the film (MP4)</a>
+</video>
+<button class="gi-play" type="button" aria-label="Play the film, 1 minute 23 seconds" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></button>
 </div>
-<div>
-<p>GameInventor is a desktop app for designing complete tabletop games: cards and decks, boards (freeform, square or hex), standees and meeples, dice, tokens, counters, player boards and rulebooks.</p>
-<p>Edit your card data and see it render live, test the game on a virtual table, then export print-ready files with bleed and crop marks, or a print-and-play sheet you can cut at home.</p><dl class="glance"><div><dt>10</dt><dd>game types to start from</dd></div><div><dt>63 &times; 88 mm</dt><dd>standard card, 3 mm bleed</dd></div><div><dt>8</dt><dd>workspaces, from Cards to Play</dd></div><div><dt>PDF</dt><dd>print-ready, with crop marks</dd></div></dl>
-</div>
+<p class="gi-film-cap muted">The film, 1:23. Everything in it is the real app, recorded as it runs.</p>
+<details>
+<summary>Read the narration</summary>
+<p>Every great game starts with an idea. This is where it becomes real. Paint the board. Tile by tile. Design one card. The whole deck follows. See it printed, before it’s printed. Tokens. Standees. Dice. A rulebook that keeps up with your pieces. Playtest it on a virtual table. Print the board in 3D. Then show it to the world. Print-ready PDFs. Bleed and crop marks included. Design. Test. Print. GameInventor. Early access at quindestudio.com.</p>
+</details>
 </div>
 </section>
-<section id="try" class="section field-blue" aria-labelledby="try-h" hidden data-needs-js>
-<div class="wrap split">
-<div class="split-head">
-<h2 id="try-h">Design a card</h2>
-<p class="muted">Edit the fields and the card updates as you type. Switch on the print guides to see the bleed, the safe area and the crop marks.</p>
+
+<nav class="subnav field-blue" aria-label="On this page"><div class="wrap"><ul><li><a href="#board">Board</a></li><li><a href="#cards">Cards</a></li><li><a href="#pieces">Pieces</a></li><li><a href="#rules">Rules</a></li><li><a href="#play">Playtest</a></li><li><a href="#print">Print</a></li><li><a href="#try" data-needs-js hidden>Design a card</a></li><li><a href="#faq">Questions</a></li></ul></div></nav>
+
+<section id="board" class="gi-feature field-white" aria-labelledby="board-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Board</p>
+<h2 id="board-h" data-reveal>Paint the board. Tile by tile.</h2>
+<p class="gi-sub" data-reveal>Hex or square. Paint a river, drop in a lake, a forest and a mountain range as blueprints, then fill everything that is still empty without touching what is there.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-board.webp" width="1280" height="800" aria-label="Painting a hex map in GameInventor: a river, then a lake, a forest grove and a mountain range, then grass over every empty cell."><source src="/assets/video/gameinventor/gi-board.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+<figcaption class="muted">Ember Reach, a sample wargame, sped up.</figcaption>
+</figure>
 </div>
-<div>
+</section>
+
+<section id="cards" class="gi-feature field-blue" aria-labelledby="cards-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Cards</p>
+<h2 id="cards-h" data-reveal>Design one card. The whole deck follows.</h2>
+<p class="gi-sub" data-reveal>Fill in the table and every card updates as you type. Bleed and the safe area stay in view, and warnings tell you when art is too low in resolution or text sits too close to the edge.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-cards.webp" width="1280" height="800" aria-label="Renaming a card in the data table; the card above changes as each letter is typed, then the preview steps through the deck."><source src="/assets/video/gameinventor/gi-cards.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+<figcaption class="muted">Shorelines, a sample tile-laying game.</figcaption>
+</figure>
+<ul class="gi-points" data-reveal>
+<li><strong>63 × 88 mm</strong>The standard card, or any size you set.</li>
+<li><strong>3 mm bleed</strong>With the safe margin drawn on every card.</li>
+<li><strong>One blueprint</strong>A layout every card in the deck fills in.</li>
+</ul>
+</div>
+</section>
+
+<section class="gi-feature field-white" aria-labelledby="card3d-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Cards in 3D</p>
+<h2 id="card3d-h" data-reveal>See it printed, before it’s printed.</h2>
+<p class="gi-sub" data-reveal>Turn any card over in 3D. Choose the card stock, its weight, its core and the finish, from linen to gloss to holo foil.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-card3d.webp" width="1280" height="800" aria-label="A card turned over in 3D to show its back, then given a holo foil finish and premium card stock."><source src="/assets/video/gameinventor/gi-card3d.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+</div>
+</section>
+
+<section id="pieces" class="gi-feature field-blue" aria-labelledby="pieces-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Pieces</p>
+<h2 id="pieces-h" data-reveal>Tokens. Standees. Dice.</h2>
+<p class="gi-sub" data-reveal>Start from a shape and a size, on card or in plastic. See them together on the table in 3D, and change a piece’s whole look in one click.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-pieces.webp" width="1280" height="800" aria-label="Standees, tokens and dice on a turning table in 3D; a standee changes silhouette, then material."><source src="/assets/video/gameinventor/gi-pieces.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+</div>
+</section>
+
+<section id="rules" class="gi-feature field-white" aria-labelledby="rules-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Rulebook</p>
+<h2 id="rules-h" data-reveal>A rulebook that keeps up with your pieces.</h2>
+<p class="gi-sub" data-reveal>Pages and facing pages with an outline, and live references to your components, so when a card is renamed the rules follow.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-rules.webp" width="1280" height="800" aria-label="The Shorelines rulebook shown as facing pages, turned spread by spread."><source src="/assets/video/gameinventor/gi-rules.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+</div>
+</section>
+
+<section id="play" class="gi-feature field-blue" aria-labelledby="play-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Playtest</p>
+<h2 id="play-h" data-reveal>Playtest it on a virtual table.</h2>
+<p class="gi-sub" data-reveal>Set up the table, deal, draw and pass the turn. Write down what you find as you play: a rule that is unclear, a piece that is too strong. Seeds keep every shuffle repeatable.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-play.webp" width="1280" height="800" aria-label="Playing cards from the hand onto the map, drawing a card, passing the turn and typing a playtest note."><source src="/assets/video/gameinventor/gi-play.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+</div>
+</section>
+
+<section id="print" class="gi-feature field-white" aria-labelledby="print-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>3D print</p>
+<h2 id="print-h" data-reveal>Print the board in 3D.</h2>
+<p class="gi-sub" data-reveal>Split the painted board into pieces that fit your printer’s bed. See the print time and the filament before you start, and export one 3MF file for your slicer.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-board3d.webp" width="1280" height="800" aria-label="Adding a 3D board pieces output: the painted board in 3D, split into four pieces for a 256 by 256 millimetre printer bed, with Export 3MF."><source src="/assets/video/gameinventor/gi-board3d.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+<ul class="gi-points" data-reveal>
+<li><strong>4 pieces</strong>For a 256 × 256 mm bed, in this example.</li>
+<li><strong>Every part a closed solid</strong>Checked to fit the bed before you export.</li>
+<li><strong>One 3MF file</strong>Colours and every part, with a parts list.</li>
+</ul>
+</div>
+</section>
+
+<section class="gi-feature field-blue" aria-labelledby="show-h">
+<div class="wrap">
+<p class="gi-kicker" data-reveal>Showcase</p>
+<h2 id="show-h" data-reveal>Then show it to the world.</h2>
+<p class="gi-sub" data-reveal>Hero shots, card fans and flat lays on a studio backdrop, wood or felt, in the light you choose. Ready for a store page or a post.</p>
+<figure class="gi-media" data-reveal>
+<video data-loop muted loop playsinline preload="none" poster="/assets/video/gameinventor/gi-showcase.webp" width="1280" height="800" aria-label="The Showcase: switching layouts to a card fan, then the surface to wood."><source src="/assets/video/gameinventor/gi-showcase.mp4" type="video/mp4"></video>
+<button class="gi-pp" type="button" aria-pressed="false" aria-label="Pause this clip" hidden><svg class="gi-i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg><svg class="gi-i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg></button>
+</figure>
+</div>
+</section>
+
+<section class="gi-trio field-white" aria-labelledby="trio-h">
+<div class="wrap">
+<h2 id="trio-h" class="gi-trio-words" data-reveal><span>Design.</span> <span>Test.</span> <span>Print.</span></h2>
+<ol>
+<li data-reveal><h3>Design</h3><p>Lay out cards, paint boards, shape tokens and standees, and write the rulebook, in one project.</p></li>
+<li data-reveal><h3>Test</h3><p>Play your game on a virtual table as you design it, and keep notes on what you find.</p></li>
+<li data-reveal><h3>Print</h3><p>Export print-ready PDFs with bleed and crop marks, a print-and-play sheet, or 3MF for a 3D printer.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="section field-blue" aria-label="At a glance">
+<div class="wrap">
+<ul class="gi-stats">
+<li data-reveal><b>13</b><span>game types to start from, or a blank project</span></li>
+<li data-reveal><b>9</b><span>workspaces, from Cards to Photo</span></li>
+<li data-reveal><b>3 mm</b><span>bleed and crop marks on every print-ready PDF</span></li>
+<li data-reveal><b>PDF</b><span>for the print shop, and 3MF for the 3D printer</span></li>
+</ul>
+</div>
+</section>
+
+<section id="try" class="section field-white" aria-labelledby="try-h" hidden data-needs-js>
+<div class="wrap">
+<div class="gi-section-h"><h2 id="try-h">Try it here.</h2><p>Edit the fields and the card updates as you type. Switch on the print guides to see the bleed, the safe area and the crop marks.</p></div>
 <div class="w w-gc" data-widget="card">
 <div class="w-controls">
 <label class="w-text">Name<input id="gc-name" type="text" value="Line Infantry" maxlength="24"></label>
@@ -112,77 +250,52 @@
 </div>
 </div>
 </div>
-</div>
 </section>
-<section id="how2" class="section field-white" aria-labelledby="how2-h">
-<div class="wrap split">
-<div class="split-head">
-<h2 id="how2-h">From idea to print</h2>
 
-</div>
-<div>
-<ol class="steps"><li><h3>Design</h3><p>Lay out cards, paint boards, shape tokens and standees, and write the rulebook.</p></li><li><h3>Test</h3><p>Play your game on a virtual table as you design it, and keep notes on what you find.</p></li><li><h3>Print</h3><p>Export print-ready PDFs with bleed and crop marks, or a print-and-play sheet.</p></li></ol>
-</div>
-</div>
-</section>
-<section id="features" class="section field-blue" aria-labelledby="features-h">
+<section id="more" class="section field-blue" aria-labelledby="more-h">
 <div class="wrap">
-<h2 id="features-h">What it looks like</h2>
-
-<ul class="rows">
-<li class="row"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-1-board-map.webp" data-caption="The board editor, with a sample project called Ember Reach."><img src="/assets/img/gameinventor-1-board-map.webp" srcset="/assets/img/gameinventor-1-board-map-480.webp 480w, /assets/img/gameinventor-1-board-map-800.webp 800w, /assets/img/gameinventor-1-board-map-1200.webp 1200w, /assets/img/gameinventor-1-board-map-1600.webp 1600w, /assets/img/gameinventor-1-board-map.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="GameInventor's board editor: a hex map painted with grass, forest, mountain, water, sand and swamp tiles, with tile blueprints listed on the left." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">The board editor, with a sample project called Ember Reach.</figcaption></figure></div><div class="row-text"><h3>Paint the board</h3><p>Paint hex or square boards tile by tile, place blueprints such as lakes, forests and mountain ranges, and keep track of how many cells are left to paint.</p></div></li>
-<li class="row row--flip"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-2-board-3d.webp" data-caption="The board, split for a 3D printer."><img src="/assets/img/gameinventor-2-board-3d.webp" srcset="/assets/img/gameinventor-2-board-3d-480.webp 480w, /assets/img/gameinventor-2-board-3d-800.webp 800w, /assets/img/gameinventor-2-board-3d-1200.webp 1200w, /assets/img/gameinventor-2-board-3d-1600.webp 1600w, /assets/img/gameinventor-2-board-3d.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="The painted hex board in 3D, split into four pieces for a 256 × 256 mm printer bed, with print time, filament and Export 3MF on the right." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">The board, split for a 3D printer.</figcaption></figure></div><div class="row-text"><h3>Then print it in 3D</h3><p>Split the painted board into pieces that fit your printer's bed. You see the print time and the filament before you start, and export one 3MF file for your slicer.</p></div></li>
-<li class="row"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-3-cards.webp" data-caption="A card, its blueprint and the data table."><img src="/assets/img/gameinventor-3-cards.webp" srcset="/assets/img/gameinventor-3-cards-480.webp 480w, /assets/img/gameinventor-3-cards-800.webp 800w, /assets/img/gameinventor-3-cards-1200.webp 1200w, /assets/img/gameinventor-3-cards-1600.webp 1600w, /assets/img/gameinventor-3-cards.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="GameInventor's card editor: a Lagoon terrain card above a table of every card in the deck, with print size, bleed and safe margin on the right." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">A card, its blueprint and the data table.</figcaption></figure></div><div class="row-text"><h3>Design the card</h3><p>Set the print size, corner radius, bleed and safe margin once, and see every card in a data table below the preview. Warnings tell you when artwork is too low in resolution or text sits too close to the edge.</p></div></li>
-<li class="row row--flip"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-4-rulebook.webp" data-caption="The rulebook, page by page."><img src="/assets/img/gameinventor-4-rulebook.webp" srcset="/assets/img/gameinventor-4-rulebook-480.webp 480w, /assets/img/gameinventor-4-rulebook-800.webp 800w, /assets/img/gameinventor-4-rulebook-1200.webp 1200w, /assets/img/gameinventor-4-rulebook-1600.webp 1600w, /assets/img/gameinventor-4-rulebook.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="GameInventor's rulebook editor: the Shorelines rulebook page with an overview and a component list, its outline on the left and page thumbnails on the right." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">The rulebook, page by page.</figcaption></figure></div><div class="row-text"><h3>Write the rulebook</h3><p>Pages and facing pages with an outline, and live references to your components, so the rules and the pieces stay in step.</p></div></li>
-<li class="row"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-5-showcase.webp" data-caption="Showcase renders."><img src="/assets/img/gameinventor-5-showcase.webp" srcset="/assets/img/gameinventor-5-showcase-480.webp 480w, /assets/img/gameinventor-5-showcase-800.webp 800w, /assets/img/gameinventor-5-showcase-1200.webp 1200w, /assets/img/gameinventor-5-showcase-1600.webp 1600w, /assets/img/gameinventor-5-showcase.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="A finished render in GameInventor's Showcase: a fan of illustrated terrain cards on a studio backdrop, with layout, surface and light settings on the right." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">Showcase renders.</figcaption></figure></div><div class="row-text"><h3>Show it off</h3><p>Render a hero shot of your game: on the board, on the table, in a box, as a card fan or flat lay. Choose the surface, the light and an image size for a social post or a final render.</p></div></li>
-<li class="row row--flip"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-6-play.webp" data-caption="Play the table and log notes."><img src="/assets/img/gameinventor-6-play.webp" srcset="/assets/img/gameinventor-6-play-480.webp 480w, /assets/img/gameinventor-6-play-800.webp 800w, /assets/img/gameinventor-6-play-1200.webp 1200w, /assets/img/gameinventor-6-play-1600.webp 1600w, /assets/img/gameinventor-6-play.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="GameInventor's Play tab: a map mat on the table, the draw piles, counters and a hand of five cards, with a panel for taking notes." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">Play the table and log notes.</figcaption></figure></div><div class="row-text"><h3>Play the table</h3><p>Set up a table for two or more players, move pieces and keep a log of what you notice, such as a rule that is unclear or a piece that is too strong. Seeds keep sessions repeatable.</p></div></li>
-<li class="row"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-7-pieces.webp" data-caption="Pieces in 3D."><img src="/assets/img/gameinventor-7-pieces.webp" srcset="/assets/img/gameinventor-7-pieces-480.webp 480w, /assets/img/gameinventor-7-pieces-800.webp 800w, /assets/img/gameinventor-7-pieces-1200.webp 1200w, /assets/img/gameinventor-7-pieces-1600.webp 1600w, /assets/img/gameinventor-7-pieces.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="Standees, tokens and dice in GameInventor's 3D view, with one-click looks and silhouette choices on the right." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">Pieces in 3D.</figcaption></figure></div><div class="row-text"><h3>Shape your pieces</h3><p>Tokens, standees and dice start from a shape and a size, on card or in plastic. See them together on the table in 3D, and change a piece's whole look in one click.</p></div></li>
-<li class="row row--flip"><div class="row-media"><figure class="shot"><a class="zoom" href="/assets/img/gameinventor-8-card-3d.webp" data-caption="A card in 3D, as it will be printed."><img src="/assets/img/gameinventor-8-card-3d.webp" srcset="/assets/img/gameinventor-8-card-3d-480.webp 480w, /assets/img/gameinventor-8-card-3d-800.webp 800w, /assets/img/gameinventor-8-card-3d-1200.webp 1200w, /assets/img/gameinventor-8-card-3d-1600.webp 1600w, /assets/img/gameinventor-8-card-3d.webp 1920w" sizes="(max-width: 52rem) 100vw, 44rem" alt="The Lagoon terrain card shown in 3D as a printed object, with card stock, weight, core and finish settings." width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption class="muted">A card in 3D, as it will be printed.</figcaption></figure></div><div class="row-text"><h3>See it printed first</h3><p>Turn any card in 3D before it goes to the printer, and choose the card stock, its weight, its core and the finish.</p></div></li>
+<div class="gi-section-h"><h2 id="more-h">And under the hood.</h2></div>
+<ul class="features">
+<li data-reveal><h3>Start from a game type</h3><p>Thirteen kinds of game, from a deck-builder to a wargame, each set up with the components that game needs. Or start from scratch.</p></li>
+<li data-reveal><h3>Autosave and recovery</h3><p>Your project saves as you go and comes back after a crash.</p></li>
+<li data-reveal><h3>Print pre-flight</h3><p>Checks warn you before you print: resolution, margins, bleed.</p></li>
+<li data-reveal><h3>Exact dice odds</h3><p>Analyse a dice pool exactly instead of guessing.</p></li>
+<li data-reveal><h3>Print and play</h3><p>Split a board onto A4 or Letter pages with an assembly map and cut lines, and print the cards as sheets to cut at home.</p></li>
+<li data-reveal><h3>Light and Dusk</h3><p>A light look and a dark one, so long sessions stay easy on the eyes.</p></li>
 </ul>
 </div>
 </section>
-<section id="more" class="section field-white" aria-labelledby="more-h">
-<div class="wrap split">
-<div class="split-head">
-<h2 id="more-h">Under the hood</h2>
 
-</div>
-<div>
-<ul class="features"><li><h3>Start from a game type</h3><p>Create a project from one of ten game types, each set up with the components that kind of game needs.</p></li><li><h3>Autosave and recovery</h3><p>Your project saves as you go and recovers after a crash.</p></li><li><h3>Print pre-flight</h3><p>Checks warn you before you print: resolution, margins, bleed.</p></li><li><h3>Exact dice odds</h3><p>Analyse a dice pool exactly instead of guessing.</p></li></ul>
-</div>
-</div>
-</section>
-<section id="faq" class="section field-blue" aria-labelledby="faq-h">
+<section id="faq" class="section field-white" aria-labelledby="faq-h">
 <div class="wrap split">
 <div class="split-head">
 <h2 id="faq-h">Questions</h2>
-
 </div>
 <div>
-<details><summary>What can I design?</summary><p>Cards and decks, boards (freeform, square or hex), standees and meeples, dice, tokens, counters, player boards and rulebooks.</p></details>
-<details><summary>What do I get out of it?</summary><p>Print-ready PDFs with bleed, crop marks and embedded fonts, plus a print-and-play sheet, and Showcase renders for sharing.</p></details>
-<details><summary>Is it finished?</summary><p>No. GameInventor is in development. The screenshots show the current app, and more is on the way.</p></details>
+<details><summary>What can I design?</summary><p>Cards and decks, boards (freeform, square or hex), standees and meeples, dice, tokens, counters, player boards, game boxes and rulebooks.</p></details>
+<details><summary>What do I get out of it?</summary><p>Print-ready PDFs with bleed, crop marks and embedded fonts; print-and-play sheets; 3MF files for a 3D printer; and Showcase renders for sharing.</p></details>
+<details><summary>Is the film the real app?</summary><p>Yes. Every shot in the film and on this page was recorded from the app as it runs, with two sample projects made from its own game types. Some clips are sped up.</p></details>
+<details><summary>Is it finished?</summary><p>No. GameInventor is in development. What you see here is the current app, and more is on the way.</p></details>
 <details><summary>Which platforms?</summary><p>It is a desktop app. Mac, Windows and Linux builds are planned.</p></details>
-<details><summary>Can I try it?</summary><p>Write to us about early access.</p></details><h3 class="facts-h">Details</h3><dl class="fact-sheet"><dt>Platform</dt><dd>Desktop (Mac, Windows and Linux builds planned)</dd><dt>Status</dt><dd>In development</dd><dt>Output</dt><dd>Print-ready PDF and print-and-play sheets</dd><dt>Saves</dt><dd>Autosave with crash recovery</dd><dt>Privacy</dt><dd>No ads, no tracking, no analytics. <a href="/apps/gameinventor/privacy/">Read the policy</a></dd></dl>
+<details><summary>Can I try it?</summary><p>Write to us about early access.</p></details>
+<h3 class="facts-h">Details</h3>
+<dl class="fact-sheet"><dt>Platform</dt><dd>Desktop (Mac, Windows and Linux builds planned)</dd><dt>Status</dt><dd>In development</dd><dt>Output</dt><dd>Print-ready PDF, print-and-play sheets, 3MF</dd><dt>Saves</dt><dd>Autosave with crash recovery</dd><dt>Privacy</dt><dd>No ads, no tracking, no analytics. <a href="/apps/gameinventor/privacy/">Read the policy</a></dd></dl>
 </div>
 </div>
 </section>
-<section id="contact" class="section field-white" aria-labelledby="contact-h">
-<div class="wrap split">
-<div class="split-head">
-<h2 id="contact-h">Stay in the loop</h2>
 
-</div>
-<div>
-<p>Write to us about GameInventor, early access, press or playtesting.</p><div class="btn-row"><a class="btn btn--solid" href="mailto:hello@quindestudio.com?subject=GameInventor">Ask about early access</a><a class="btn" href="/press/">Press kit</a></div>
-</div>
+<section id="contact" class="gi-cta field-blue" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h" data-reveal>Make the game you keep thinking about.</h2>
+<p data-reveal>Write to us about GameInventor, early access, press or playtesting.</p>
+<div class="btn-row" data-reveal><a class="btn btn--solid" href="mailto:hello@quindestudio.com?subject=GameInventor">Ask about early access</a><a class="btn" href="/press/">Press kit</a></div>
 </div>
 </section>
-<section id="more-from" class="section field-blue" aria-labelledby="more-from-h">
+
+<section id="more-from" class="section field-white" aria-labelledby="more-from-h">
 <div class="wrap split">
 <div class="split-head">
 <h2 id="more-from-h">More from Quinde Studio</h2>
-
 </div>
 <div>
 <ul class="related"><li><h3><a href="/games/magic-mountain/">Magic Mountain</a></h3><p>Build the mountain while you climb it.</p><p class="muted small">Tabletop game for 2 to 4 players</p></li><li><h3><a href="/apps/reposync/">RepoSync</a></h3><p>Commits and pushes your repos from the menu bar, and asks first when a change is big or risky.</p><p class="muted small">macOS 14 or later, Apple silicon</p></li></ul>
