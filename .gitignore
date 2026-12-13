@@ -3,3 +3,7 @@
 
 # Logo sources (the site uses processed copies in assets/)
 Logo/
+
+# Secrets: never commit, never publish
+.env
+.env.*
