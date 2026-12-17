@@ -3,8 +3,8 @@
  * Viewer: click any content image to see it large on liquid glass. Close with the × button,
  * Esc, or a click anywhere outside the frame. Arrows, ‹ › keys and swipes step through the
  * other images: those of the same carousel, or the page's other images.
- * Left alone: images inside links or buttons, SVG, anything shown under 180 px wide, and
- * anything inside [data-no-zoom].
+ * Left alone: images inside links or buttons, SVG, anything shown under 180 px wide, anything
+ * inside [data-no-zoom], and elements that have their own zoom or tilt ([data-zoom], [data-tilt]).
  *
  * Carousels: <div class="carousel" data-carousel> with .car-viewport > .car-track > .car-slide,
  * and .car-prev / .car-next buttons and an empty .car-dots. Scroll-snap does the sliding;
@@ -22,7 +22,8 @@
   /* ---------- which images can be enlarged ---------- */
   function isZoomable(img) {
     if (!img || img.tagName !== 'IMG') return false;
-    if (img.closest('[data-no-zoom], button, label, .vw')) return false;
+    /* elements with their own zoom or tilt (the Magic Mountain cards, tiles and tilt photos) keep it */
+    if (img.closest('[data-no-zoom], [data-zoom], [data-tilt], button, label, .vw')) return false;
     var a = img.closest('a');
     if (a && !a.classList.contains('zoom')) return false;
     var src = img.currentSrc || img.src || '';
