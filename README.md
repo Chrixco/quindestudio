@@ -22,7 +22,9 @@ Then open http://localhost:8765/. Links are root-relative (`/assets/...`), so pr
 | `assets/site.css` | All styles. Two colours (`--blue`, `--white`); type, spacing and layout follow the golden ratio |
 | `assets/heromap.js` | Magic Mountain's living map (ported from the game's own website) |
 | `assets/video` | The Magic Mountain how-to-play video (17 MB) and its poster |
-| `assets/project.js` | Project pages: screenshot lightbox, in-page navigation and five small previews (Dusk warmth, RepoSync limits, GameInventor card, Magic Mountain frames, Automata Dungeon sandbox) |
+| `assets/project.js` | Project pages: in-page navigation and five small previews (Dusk warmth, RepoSync limits, GameInventor card, Magic Mountain frames, Automata Dungeon sandbox) |
+| `assets/viewer.js`, `assets/viewer.css` | Every page: click an image to enlarge it on liquid glass (× button, Esc or a click outside the frame closes; arrows, keys and swipes step through), and the glass carousels. Images inside links, SVGs, anything under 180 px and `[data-no-zoom]` are left alone |
+| `scripts/viewer.py` | Links the viewer on every page and builds each project page's carousel from its `a.zoom` screenshots. Run it after adding screenshots or pages; bump `V` in it when `viewer.*` change |
 | `assets/engine.js`, `assets/demo.js` | Demo board: simplified game rules (engine) and the DOM driver |
 | `assets/` icons, `og-image.png`, `favicon.svg`, `favicon.ico` | Brand and social images |
 | `_headers` | Security headers and caching for Netlify / Cloudflare Pages |

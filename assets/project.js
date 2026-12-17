@@ -1,4 +1,4 @@
-/* Project pages: lightbox, in-page navigation and the small interactive previews. */
+/* Project pages: in-page navigation and the small interactive previews. */
 (function () {
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -24,38 +24,7 @@
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
   })();
 
-  /* Lightbox for screenshots */
-  (function () {
-    var zooms = $$('a.zoom');
-    if (!zooms.length || typeof HTMLDialogElement === 'undefined') return;
-    var dlg = document.createElement('dialog');
-    dlg.className = 'lightbox';
-    dlg.setAttribute('aria-label', 'Screenshot viewer');
-    dlg.innerHTML = '<figure class="lb-fig"><img alt=""><figcaption></figcaption></figure>' +
-      '<button type="button" class="lb-btn lb-close" aria-label="Close">×</button>' +
-      '<button type="button" class="lb-btn lb-prev" aria-label="Previous screenshot">‹</button>' +
-      '<button type="button" class="lb-btn lb-next" aria-label="Next screenshot">›</button>';
-    document.body.appendChild(dlg);
-    var im = $('img', dlg), cap = $('figcaption', dlg), cur = 0, opener = null;
-    function show(i) {
-      cur = (i + zooms.length) % zooms.length;
-      var a = zooms[cur], t = $('img', a);
-      im.src = a.getAttribute('href'); im.alt = t ? t.alt : '';
-      cap.textContent = a.getAttribute('data-caption') || '';
-    }
-    zooms.forEach(function (a, i) {
-      a.addEventListener('click', function (e) { e.preventDefault(); opener = a; show(i); dlg.showModal(); });
-    });
-    $('.lb-close', dlg).addEventListener('click', function () { dlg.close(); });
-    $('.lb-prev', dlg).addEventListener('click', function () { show(cur - 1); });
-    $('.lb-next', dlg).addEventListener('click', function () { show(cur + 1); });
-    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') show(cur - 1);
-      if (e.key === 'ArrowRight') show(cur + 1);
-    });
-    dlg.addEventListener('close', function () { if (opener) opener.focus(); });
-  })();
+  /* Screenshots open in the shared viewer (assets/viewer.js). */
 
   /* Dusk: warmth preview */
   function dusk(root) {
