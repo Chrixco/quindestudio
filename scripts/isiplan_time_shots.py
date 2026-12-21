@@ -114,12 +114,14 @@ def save(canvas, name):
 
 
 def compose():
-    # 1 hero: the Mac's Today with the iPhone in front
+    # 1 hero: the Mac's Today, the iPhone in front on the left, Apple Watch in front on the right
     c = backdrop()
-    m = mac('01-today.png', 1180)
-    place(c, m, 330, 150, 14)
-    p = phone('01-today.png', 300)
-    place(c, p, 110, 1000 - p.height - 70, 33)
+    m = mac('01-today.png', 1120)
+    place(c, m, 300, 120, 14)
+    p = phone('01-today.png', 290)
+    place(c, p, 100, 1000 - p.height - 60, 32)
+    w = watch('01-clock.png', 210)
+    place_free(c, w, 1600 - w.width - 90, 1000 - w.height - 40)
     save(c, 'isiplan-time-1-hero')
 
     # 2 iPhone: Today, a day, Days
