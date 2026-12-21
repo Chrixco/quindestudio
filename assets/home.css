@@ -26,6 +26,7 @@
 .hm-tile .btn-row { justify-content: center; margin-bottom: var(--s2); }
 .hm-tile .btn { min-height: 2.4rem; padding-inline: var(--s3); font-size: var(--t-1); }
 .hm-meta { margin: 0 0 var(--s4); font-size: var(--t-1); }
+.hm-link { display: contents; }
 .hm-art { margin-top: auto; width: 100%; max-width: 40rem; }
 .hm-art img, .hm-art video { display: block; width: 100%; height: auto; border-radius: var(--s3) var(--s3) 0 0; }
 

@@ -14,7 +14,7 @@ import html, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-V = 4
+V = 5
 CSS = f'<link rel="stylesheet" href="/assets/viewer.css?v={V}">'
 JS = f'<script src="/assets/viewer.js?v={V}" defer></script>'
 CHECK = '--check' in sys.argv
