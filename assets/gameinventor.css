@@ -24,16 +24,38 @@
   border-radius: var(--s3); background: var(--white);
   box-shadow: 0 var(--s4) var(--s6) rgb(0 0 0 / 0.28);
 }
+/* The play button covers the poster, so a click anywhere starts the film; the circle sits in the middle */
 .gi-play {
-  position: absolute; inset: 0; margin: auto; width: 6.854rem; height: 6.854rem;
-  display: grid; place-items: center; border: 0; border-radius: 50%;
-  background: var(--white); color: var(--blue); cursor: pointer;
-  box-shadow: 0 var(--s2) var(--s4) rgb(0 0 0 / 0.25);
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: grid; place-content: center; justify-items: center; gap: var(--s2);
+  border: 0; border-radius: var(--s3); padding: 0;
+  background: transparent; color: var(--blue); cursor: pointer;
+}
+.gi-play-c {
+  width: 6.854rem; height: 6.854rem; display: grid; place-items: center; border-radius: 50%;
+  background: var(--white); box-shadow: 0 var(--s2) var(--s4) rgb(0 0 0 / 0.25);
   transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
 }
-.gi-play:hover { transform: scale(1.06); }
+.gi-play:hover .gi-play-c, .gi-play:focus-visible .gi-play-c { transform: scale(1.06); }
+.gi-play:focus-visible { outline: 3px solid var(--white); outline-offset: -3px; }
 .gi-play svg { width: 38%; height: 38%; margin-left: 8%; fill: currentColor; }
+.gi-play-t {
+  padding: 0.2rem 0.75rem; border-radius: 999px; font-size: var(--t-1); font-weight: 700;
+  font-variant-numeric: tabular-nums; background: rgb(255 255 255 / 0.92); color: var(--blue);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
 .gi-play[hidden] { display: none; }
+
+/* Waiting for data: a ring in the middle (the browser's controls carry on underneath) */
+.gi-player::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 3rem; height: 3rem; margin: -1.5rem 0 0 -1.5rem;
+  border-radius: 50%; border: 3px solid rgb(255 255 255 / 0.35); border-top-color: var(--white);
+  opacity: 0; pointer-events: none; transition: opacity 0.2s 0.3s;
+  animation: gi-spin 0.9s linear infinite;
+}
+.gi-player.is-busy::after { opacity: 1; }
+@keyframes gi-spin { to { transform: rotate(1turn); } }
+.gi-film-err { margin: var(--s3) auto 0; text-align: center; font-weight: 700; }
 .gi-film-cap { margin: var(--s3) auto 0; text-align: center; font-size: var(--t-1); }
 .gi-film details { max-width: 46rem; margin: var(--s3) auto 0; }
 .gi-film summary { cursor: pointer; font-weight: 700; text-align: center; }
@@ -113,13 +135,14 @@
 
 @media (prefers-reduced-motion: reduce) {
   .gi-js [data-reveal], .gi-js .gi-media[data-reveal], .gi-js .gi-trio-words span { opacity: 1; transform: none; transition: none; }
-  .gi-play { transition: none; }
+  .gi-play-c { transition: none; }
+  .gi-player::after { animation-duration: 2.4s; }
 }
 
 @media (max-width: 52rem) {
   .gi-feature { padding-block: var(--s6) var(--s5); }
   .gi-trio ol { grid-template-columns: minmax(0, 1fr); }
   .gi-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gi-play { width: 4.236rem; height: 4.236rem; }
+  .gi-play-c { width: 4.236rem; height: 4.236rem; }
 }
 .gi-media:not(:has(figcaption)) .gi-pp { bottom: var(--s2); }
