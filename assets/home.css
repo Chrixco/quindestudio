@@ -38,7 +38,7 @@
 .hm-big .hm-art video, .hm-big .hm-art img { box-shadow: 0 var(--s4) var(--s6) rgb(0 0 0 / 0.22); }
 
 /* Icon tile (an app with an icon but no screenshots yet) */
-.hm-icon { margin: auto 0 var(--s6); width: 9rem; height: 9rem; border-radius: 22.37%; box-shadow: 0 var(--s3) var(--s5) rgb(0 0 0 / 0.22); }
+.hm-name-icon { display: inline-block; width: 0.82em; height: 0.82em; margin-right: 0.22em; vertical-align: -0.04em; border-radius: 22.37%; box-shadow: 0 0.04em 0.12em rgb(0 0 0 / 0.2); }
 /* Type tile (no artwork yet) */
 .hm-word { margin: auto 0 var(--s6); font-size: clamp(var(--t4), 9vw, var(--t5)); font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; }
 
@@ -89,3 +89,5 @@
 .gi-pp[hidden] { display: none; }
 .hm-hero .banner-inner { align-items: center; text-align: center; min-height: min(44rem, 80svh); }
 .hm-hero.banner h1 { margin-inline: auto; }
+.hm-name { color: inherit; text-decoration: none; }
+.hm-name:hover { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.12em; }

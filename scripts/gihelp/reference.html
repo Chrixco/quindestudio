@@ -1,0 +1,85 @@
+<article id="shortcuts" class="hp-art" data-topic>
+<h3>Keyboard shortcuts</h3>
+<p class="hp-sum">Press <kbd>⌘/</kbd> in the app for the full, searchable list. On Windows and Linux, use Ctrl for ⌘.</p>
+<table class="hp-table hp-keys">
+<caption class="sr-only">Keyboard shortcuts</caption>
+<thead><tr><th scope="col">Action</th><th scope="col">Keys</th></tr></thead>
+<tbody>
+<tr><td>Search commands, cards and help</td><td><kbd>⌘K</kbd></td></tr>
+<tr><td>New project / Open project</td><td><kbd>⌘N</kbd> / <kbd>⌘O</kbd></td></tr>
+<tr><td>Save / Save as</td><td><kbd>⌘S</kbd> / <kbd>⇧⌘S</kbd></td></tr>
+<tr><td>Undo / Redo</td><td><kbd>⌘Z</kbd> / <kbd>⇧⌘Z</kbd></td></tr>
+<tr><td>Go to a tab: Cards, Board, Pieces, Packaging, Rules, Pixel, Showcase, Play</td><td><kbd>⌘1</kbd> … <kbd>⌘8</kbd></td></tr>
+<tr><td>Fit to window</td><td><kbd>⌘9</kbd></td></tr>
+<tr><td>Import &amp; Export</td><td><kbd>⌥⌘E</kbd></td></tr>
+<tr><td>Import a spreadsheet</td><td><kbd>⇧⌘I</kbd></td></tr>
+<tr><td>Export again</td><td><kbd>⇧⌘E</kbd></td></tr>
+<tr><td>Add a card / Duplicate</td><td><kbd>⇧⌘N</kbd> / <kbd>⌘D</kbd></td></tr>
+<tr><td>All cards as a grid</td><td><kbd>⌥⌘L</kbd></td></tr>
+<tr><td>Text style</td><td><kbd>⌘T</kbd></td></tr>
+<tr><td>Left panel / Right panel / Focus mode</td><td><kbd>⌘\</kbd> / <kbd>⌥⌘\</kbd> / <kbd>⌥⌘.</kbd></td></tr>
+<tr><td>Dark theme</td><td><kbd>⇧⌘D</kbd></td></tr>
+<tr><td>Guide / Shortcuts / Settings</td><td><kbd>⌘?</kbd> / <kbd>⌘/</kbd> / <kbd>⌘,</kbd></td></tr>
+<tr><td>Steps or views within a tab (Cards views, Board and Pieces steps)</td><td><kbd>⌥1</kbd> … <kbd>⌥4</kbd></td></tr>
+<tr><td>Cards: text, picture, rectangle, ellipse, line, arrow, polygon, star, pen</td><td><kbd>T</kbd> <kbd>I</kbd> <kbd>R</kbd> <kbd>O</kbd> <kbd>L</kbd> <kbd>A</kbd> <kbd>G</kbd> <kbd>S</kbd> <kbd>P</kbd></td></tr>
+<tr><td>Board: paint, rectangle, line, fill, erase, pick, region, river/road/wall</td><td><kbd>B</kbd> <kbd>R</kbd> <kbd>L</kbd> <kbd>G</kbd> <kbd>E</kbd> <kbd>I</kbd> <kbd>F</kbd> <kbd>D</kbd></td></tr>
+<tr><td>Board: zone, track, route, marker, card slot, blueprint, measure</td><td><kbd>O</kbd> <kbd>J</kbd> <kbd>P</kbd> <kbd>K</kbd> <kbd>S</kbd> <kbd>N</kbd> <kbd>M</kbd></td></tr>
+<tr><td>Pieces: blank token, standee, D6, punchboard, odds calculator</td><td><kbd>⌥T</kbd> <kbd>⌥S</kbd> <kbd>⌥D</kbd> <kbd>⌥P</kbd> <kbd>⌥⇧O</kbd></td></tr>
+<tr><td>Rules: headline 1–3, paragraph, page break, find</td><td><kbd>⌥⌘1</kbd>–<kbd>⌥⌘3</kbd> <kbd>⌥⌘0</kbd> <kbd>⌘↵</kbd> <kbd>⌘F</kbd></td></tr>
+<tr><td>Play: draw, shuffle, discard, turn over, rotate, roll, next turn, note</td><td><kbd>D</kbd> <kbd>S</kbd> <kbd>X</kbd> <kbd>F</kbd> <kbd>R</kbd> <kbd>Enter</kbd> <kbd>T</kbd> <kbd>N</kbd></td></tr>
+</tbody>
+</table>
+</article>
+
+<section id="trouble" class="hp-art" aria-labelledby="trouble-h">
+<h3 id="trouble-h">Troubleshooting</h3>
+<details data-topic><summary>My printed cards are the wrong size</summary><p>The PDF is exact; the print dialog is usually the culprit. Print at <b>Actual size</b> or <b>100 %</b>, not “Fit to page” or “Shrink oversized pages”. Measure the 50 mm bar in the page footer: if it is not 50 mm, the printer scaled the page.</p></details>
+<details data-topic><summary>The backs do not line up with the fronts</summary><p>Most home printers shift the second side slightly. Print the alignment test from the <b>Backs</b> tab, then use <b>Backs on separate pages at the end</b> or the <b>Fold-over cards A4</b> preset, which avoids the problem. Designs with a plain border around the back hide small shifts.</p></details>
+<details data-topic><summary>“Rendering at … DPI. Print requires 300 DPI minimum.”</summary><p>A picture is too small for its size on the card, so it would print blurry. Use a larger picture: for a 63 × 88 mm card, artwork that covers the card with bleed needs about 820 × 1110 pixels. When the editor is zoomed out, the message can refer to the on-screen preview; the export’s <b>Pre-flight</b> list is the one that counts.</p></details>
+<details data-topic><summary>“Text sits … mm from the trim line”</summary><p>Cutting is never perfect, often ±0.5 mm or worse, so text near the edge can be cut off. Move the text inside the <b>safe area</b>, the dashed line inside the card. Switch on <b>Safe area</b> in the toolbar to see it. <b>How to fix</b> under the warning shows how.</p></details>
+<details data-topic><summary>A picture prints as a plain block</summary><p>That layer has no picture yet. Select the layer and choose a picture, or delete the layer if you do not need it. Pictures are copied into the project, so editing the original file later does not change the card: add it again.</p></details>
+<details data-topic><summary>The app closed and I lost changes</summary><p>Open the project again. If there is a recovery copy, you are offered <b>Recover my work</b>. Recovery copies are written every 10 seconds. If that does not appear, the project’s <code>backups</code> folder has your last 5 saves.</p></details>
+<details data-topic><summary>My spreadsheet import created duplicate cards</summary><p>Rows are matched by the <b>ID</b> column. If the IDs were deleted or changed, rows come in as new cards. Undo the import with <kbd>⌘Z</kbd> (it is one step), restore the ID column from a fresh export, and import again.</p></details>
+<details data-topic><summary>A window covers what I need</summary><p>Panels can float. Drag the window by its title, use its collapse button, or choose <b>Window ▸ Dock all windows</b> to put every floating panel back in place. <b>Settings ▸ General ▸ Reset the layout…</b> puts everything back as it first came.</p></details>
+<details data-topic><summary>I cannot save in the practice project</summary><p>That is on purpose: the practice project can never overwrite real work. Use <b>Back to</b> in the banner to return to your own project.</p></details>
+</section>
+
+<section id="faq" class="hp-art" aria-labelledby="faq-h">
+<h3 id="faq-h">Questions</h3>
+<details data-topic><summary>Which computers does GameInventor run on?</summary><p>It is a desktop app. The Mac comes first; Windows and Linux builds are planned.</p></details>
+<details data-topic><summary>Can I get it now? What does it cost?</summary><p>GameInventor is in development and the price is not set yet. <a href="mailto:hello@quindestudio.com?subject=GameInventor%20early%20access">Write to us about early access</a>.</p></details>
+<details data-topic><summary>Do I need an account or an internet connection?</summary><p>No. There is no account and no sign-in, and it works offline. Only optional things that fetch from the web, such as a Google Sheets or Google Docs link, need a connection.</p></details>
+<details data-topic><summary>Where are my projects stored?</summary><p>Wherever you choose. A project is a folder holding <code>project.db</code> (the game), an <code>assets</code> folder for pictures and fonts, <code>exports</code> and <code>backups</code>. Copy the folder to back it up or move it to another computer.</p></details>
+<details data-topic><summary>Which card size do my cards have? Can I change it?</summary><p>The card size comes from the game type you start with, usually poker size, 63 × 88 mm, with 3 mm bleed and a 3 mm safe margin. You can see it in the blueprint’s settings. Changing the size of an existing project’s cards is not in the app yet.</p></details>
+<details data-topic><summary>Which paper sizes can I print on?</summary><p>All the common ones: A, B and C series, SRA, US Letter, Legal and Tabloid, and custom sheets. <b>Best fit</b> picks the paper with the least waste for each part.</p></details>
+<details data-topic><summary>Can I use my own fonts?</summary><p>Yes, TrueType (.ttf) and OpenType (.otf). They are embedded in the PDF. Font collections (.ttc) are not supported. Archivo and JetBrains Mono come with the app.</p></details>
+<details data-topic><summary>What files can I bring in?</summary><p>Excel (.xlsx) and CSV spreadsheets, Google Sheets links, Word (.docx) and Google Docs for the rulebook, pictures (PNG, JPEG, WebP, GIF and more), fonts, and printer colour profiles (.icc).</p></details>
+<details data-topic><summary>What files can I get out?</summary><p>Print-ready PDF (RGB, or CMYK as PDF/X-4), print-and-play sheets, SVG and DXF cut files, PNG and sprite sheets, Tabletop Simulator decks, Excel and CSV, a Word rulebook, STL and 3MF for 3D printers, GIF, and MP4 video.</p></details>
+<details data-topic><summary>Does it enforce my game’s rules when I playtest?</summary><p>No. The Play tab is a virtual tabletop: it shuffles, deals, rolls and keeps score, and you apply the rules, just as at a real table. That keeps it working for any game.</p></details>
+<details data-topic><summary>Is there a way to check colourblind readability?</summary><p>Not yet. Colourblind simulation and on-screen soft proofing are planned.</p></details>
+<details data-topic><summary>Does it collect any data?</summary><p>No. No ads, no tracking, no analytics. Read the <a href="/apps/gameinventor/privacy/">GameInventor privacy policy</a>.</p></details>
+</section>
+
+<section id="glossary" class="hp-art" aria-labelledby="glossary-h">
+<h3 id="glossary-h">Glossary</h3>
+<dl class="hp-gloss">
+<div data-topic><dt>Blueprint</dt><dd>A design shared by many cards or pieces. Change the blueprint and everything made from it changes.</dd></div>
+<div data-topic><dt>Trim line</dt><dd>Where the card is cut: its finished size.</dd></div>
+<div data-topic><dt>Bleed</dt><dd>Extra artwork, usually 3 mm, beyond the trim line, so a slightly off cut never leaves a white edge.</dd></div>
+<div data-topic><dt>Safe area</dt><dd>The zone inside the trim line, usually 3 mm in, where text and anything important stays clear of the cut.</dd></div>
+<div data-topic><dt>Crop marks</dt><dd>Short lines outside the card that show the cutter where to cut.</dd></div>
+<div data-topic><dt>DPI</dt><dd>Dots per inch: how much detail a picture has at its printed size. 300 is the standard for print.</dd></div>
+<div data-topic><dt>CMYK</dt><dd>The four inks of a printing press. Screens use RGB; print houses often want files converted to CMYK with their colour profile.</dd></div>
+<div data-topic><dt>PDF/X-4</dt><dd>A PDF standard for print that carries the colour profile with the file.</dd></div>
+<div data-topic><dt>Punchboard</dt><dd>A thick sheet with tokens and standees die-cut into it, to punch out.</dd></div>
+<div data-topic><dt>Print-and-play</dt><dd>A game sent as files that players print and cut at home.</dd></div>
+<div data-topic><dt>Pre-flight</dt><dd>The checks run before export: resolution, margins, bleed, missing pictures.</dd></div>
+<div data-topic><dt>Seed</dt><dd>The number that decides every shuffle and roll on the Play table, so a game can be replayed exactly.</dd></div>
+</dl>
+</section>
+
+<section id="contact" class="hp-art hp-contact" aria-labelledby="contact-h">
+<h3 id="contact-h">Still stuck?</h3>
+<p>Write to <a href="mailto:support@quindestudio.com?subject=GameInventor">support@quindestudio.com</a>. Tell us what you were trying to do, what happened instead, and your computer and system version. A screenshot helps. In the app, <b>Help ▸ Report a bug…</b> writes a report with your version and system: choose <b>Copy report</b> and paste it in.</p>
+<p class="muted small">Every question we get makes this page better.</p>
+</section>

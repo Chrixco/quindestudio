@@ -1,0 +1,77 @@
+<p class="hp-sum">GameInventor is in development. These are the limits we know about today, with a way around them where there is one. Updated with each build.</p>
+
+<h2 class="hp-group-h" id="ki-print">Printing and files</h2>
+
+<article id="ki-pdfx1a" class="hp-art" data-topic>
+<h3>No PDF/X-1a, and PDF/X-4 is not yet certified</h3>
+<p class="hp-sum">CMYK export writes PDF/X-4 with your printer’s colour profile. It has not yet been checked with a validator such as Acrobat preflight.</p>
+<p><b>Work around it:</b> send your printer a sample file first and ask them to preflight it. If they need PDF/X-1a, ask whether they accept PDF/X-4; most current print houses do.</p>
+</article>
+
+<article id="ki-cmyk-browser" class="hp-art" data-topic>
+<h3>CMYK conversion needs the desktop app</h3>
+<p class="hp-sum">The browser preview of GameInventor exports RGB PDFs only, and cannot save projects.</p>
+</article>
+
+<article id="ki-proof" class="hp-art" data-topic>
+<h3>No colourblind simulation or soft proofing yet</h3>
+<p class="hp-sum">You cannot yet preview your cards as a colourblind player sees them, or as they will look printed in CMYK.</p>
+<p><b>Work around it:</b> do not rely on colour alone: add a symbol or a word to anything players must tell apart, and print a test sheet.</p>
+</article>
+
+<article id="ki-images" class="hp-art" data-topic>
+<h3>Pictures are copied, not linked</h3>
+<p class="hp-sum">A picture you add is copied into the project. Editing the original file does not update your cards, and missing files cannot be relinked.</p>
+<p><b>Work around it:</b> after editing a picture, add it again to the layer or blueprint that uses it.</p>
+</article>
+
+<article id="ki-punch" class="hp-art" data-topic>
+<h3>Punchboards do not interlock shapes</h3>
+<p class="hp-sum">The punchboard places each piece by its bounding box, so hexagonal tokens do not nest into each other and use more of the sheet than they could.</p>
+</article>
+
+<article id="ki-tts" class="hp-art" data-topic>
+<h3>Tabletop Simulator export is untested in the game itself</h3>
+<p class="hp-sum">The deck sheets and saved object follow Tabletop Simulator’s format, but we have not loaded them in Tabletop Simulator yet.</p>
+<p>If something does not load, <a href="/apps/gameinventor/help/contact/">tell us</a> and attach the exported folder.</p>
+</article>
+
+<h2 class="hp-group-h" id="ki-design">Designing</h2>
+
+<article id="ki-rules" class="hp-art" data-topic>
+<h3>Rulebook limits</h3>
+<p class="hp-sum">The writing check is English only; there is no italic in the bundled fonts; pictures and callouts do not split across pages; a PDF holds one language; icons inside table cells are dropped when you import a Word document.</p>
+</article>
+
+<article id="ki-play" class="hp-art" data-topic>
+<h3>The Play table does not run your rules</h3>
+<p class="hp-sum">It is a virtual tabletop you play by hand. Set-up forms and bags cannot be edited yet.</p>
+</article>
+
+<article id="ki-photo" class="hp-art" data-topic>
+<h3>Photo tab limits</h3>
+<p class="hp-sum">8 bits per channel, no colour profiles, no brush masks and no LUTs. Photos over 120 megapixels are refused.</p>
+</article>
+
+<article id="ki-perf" class="hp-art" data-topic>
+<h3>Very large projects</h3>
+<p class="hp-sum">Speed has not yet been measured on very large projects, such as thousands of cards with full-size artwork. If GameInventor slows down, <a href="/apps/gameinventor/help/contact/">tell us</a> how big the project is.</p>
+</article>
+
+<h2 class="hp-group-h" id="ki-platform">Platforms and services</h2>
+
+<article id="ki-platforms" class="hp-art" data-topic>
+<h3>Mac first; Windows and Linux later</h3>
+<p class="hp-sum">The first version is for the Mac. Steam Cloud, Steam Workshop and achievements are not available yet.</p>
+</article>
+
+<article id="ki-guide" class="hp-art" data-topic>
+<h3>Some shortcuts in the in-app Guide are out of date</h3>
+<p class="hp-sum">The Guide in this build names some older shortcuts. The menus are right: Packaging is <kbd>⌘4</kbd> and Rules <kbd>⌘5</kbd>, Import &amp; Export is <kbd>⌥⌘E</kbd>, and All cards as a grid is <kbd>⌥⌘L</kbd>. See <a href="#shortcuts">Keyboard shortcuts</a>.</p>
+</article>
+
+<article id="ki-windows" class="hp-art" data-topic>
+<h3>Floating windows can cover dialogs</h3>
+<p class="hp-sum">A floating panel, such as the Dice tray on the Play tab, can sit on top of the Import &amp; Export window.</p>
+<p><b>Work around it:</b> close or collapse the floating panel, or choose <b>Window ▸ Dock all</b>, before opening Import &amp; Export.</p>
+</article>

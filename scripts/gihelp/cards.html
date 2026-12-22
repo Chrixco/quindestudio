@@ -1,0 +1,364 @@
+<h2 class="hp-group-h" id="g-cards-basics">The Cards tab</h2>
+
+<article id="cards-views" class="hp-art" data-topic>
+<h3>The four views of the Cards tab</h3>
+<p class="hp-sum">Cards are made in four views along the top: <b>Blueprints</b> (design the card), <b>Deck</b> (choose its cards), <b>Table</b> (fill in the values) and <b>3D</b> (see it printed).</p>
+<table class="hp-table">
+<caption class="sr-only">The Cards views</caption>
+<thead><tr><th scope="col">View</th><th scope="col">What you do there</th><th scope="col">Keys</th></tr></thead>
+<tbody>
+<tr><th scope="row">Blueprints</th><td>Design a card face and its variations</td><td><kbd>⌥1</kbd></td></tr>
+<tr><th scope="row">Deck</th><td>Which cards are in the deck, how many copies, and which blueprint each uses</td><td><kbd>⌥2</kbd></td></tr>
+<tr><th scope="row">Table</th><td>Every card’s values in one spreadsheet</td><td><kbd>⌥3</kbd></td></tr>
+<tr><th scope="row">3D</th><td>The card as a printed object, front and back</td><td><kbd>⌥4</kbd></td></tr>
+</tbody>
+</table>
+[[fig:cards-workspace|The Cards tab in Blueprints for the Chess project. Left: the card's layers, Flavour, Effects, Type line, Name, Moves and Card colour. Middle: the opening card Ruy López at true size. Right: the blueprint's print size, 63 by 88 millimetres with 3 millimetre bleed. Below: a table of the eight opening cards.|Blueprints with <b>Table too</b> on: the design above, every card’s values below.]]
+<p class="hp-tip"><b>Table too</b>, in Blueprints, shows the table under the card so you can design and fill in values together.</p>
+</article>
+
+<h2 class="hp-group-h" id="g-cards-blueprints">Blueprints</h2>
+
+<article id="card-design" class="hp-art" data-topic>
+<h3>What a blueprint is</h3>
+<p class="hp-sum">A <b>blueprint</b> is a saved card design: the layout every card that uses it shares. Change it once and every one of those cards changes. Each blueprint is a <b>Front</b> or a <b>Back</b>.</p>
+<ul class="hp-list">
+<li>The line under the panel heading says how far a change reaches, for example “Changes 6 cards using ‘Card front’”.</li>
+<li>Cards keep their own values (name, cost, text, picture); the blueprint decides where and how they appear.</li>
+<li>A <b>variation</b> is a blueprint that follows another except where you change it: a rare version with a gold frame, a spell version without a stat line.</li>
+<li>Switch between blueprints with the dropdown above the card, and between <b>Front</b> and <b>Back</b> beside it.</li>
+</ul>
+</article>
+
+<article id="new-blueprint" class="hp-art" data-topic>
+<h3>Create a new blueprint</h3>
+<p class="hp-sum">Start from a finished starter design, from what is on the canvas, from a blank card, or as a variation.</p>
+<ol class="hp-steps">
+<li>Choose <b>New blueprint</b> above the card, or <b>Card ▸ Blueprint ▸ New blueprint</b>.</li>
+<li>Type a <b>Name</b> and choose <b>Which side of the card</b>: <b>Front</b> or <b>Back</b>.</li>
+<li>Choose <b>Start from</b>:
+<ul>
+<li><b>A starter design</b>: a finished design, drawn with your own card’s words. Fronts include Classic fantasy, Spell and event, Sci-fi unit, Party prompt, Number card and map tiles; backs include Classic crest, Sci-fi grid, Playing-card lattice, Party burst and Minimal mark.</li>
+<li><b>The design on the canvas</b>: keeps a copy of the card you are designing.</li>
+<li><b>A blank card</b>: your project’s card size and bleed, with no layers.</li>
+<li><b>A variation of another blueprint</b>: choose the blueprint it <b>Follows</b>.</li>
+</ul></li>
+<li>Choose <b>Create</b>.</li>
+</ol>
+[[fig:cards-new-blueprint|The New blueprint window: a name, Front or Back, and Start from: a starter design, selected, with thumbnails Classic fantasy, Spell and event, Sci-fi unit, Party prompt and Number card, each drawn with the card Ruy López; the design on the canvas; a blank card; or a variation.|Starter designs are drawn with your own card’s words.]]
+<p class="hp-tip"><b>Empty deck?</b> The Deck view offers the starter designs straight away, and <b>Card ▸ New card from a design</b> makes a card and its blueprint in one go.</p>
+</article>
+
+<article id="variations" class="hp-art" data-topic>
+<h3>Variations: one design, several versions</h3>
+<p class="hp-sum">A variation follows its parent blueprint: change the parent and the variation changes too, except for the layers you changed or kept in the variation.</p>
+<ol class="hp-steps">
+<li>Open the parent blueprint and choose <b>Make a variation</b>. Or edit the canvas and choose <b>Card ▸ Blueprint ▸ Save the canvas as a variation</b>; a message lists what it changes.</li>
+<li>In the variation, select a layer. Its <b>Blueprint</b> section shows whether it is <b>Only in this variation</b> or <b>Kept as it is</b>.</li>
+<li>Right-click a layer for <b>Keep as it is</b> (later changes to the parent will not reach it), <b>Follow</b> the parent again, <b>Keep everything</b> or <b>Follow everything</b>.</li>
+</ol>
+[[fig:cards-variation|A blueprint called Card front variation. Its settings say it follows Card front, with Follows beside size, bleed, safe area, corner radius and background, and the buttons Keep everything and Follow everything.|A variation: every setting it follows is marked <b>Follows</b>.]]
+<ul class="hp-list">
+<li>On the parent, each variation shows a badge per layer: <b>Follows</b>, <b>Kept</b>, <b>Changed</b> or <b>Hidden</b>. Click a badge to switch it; <b>Keep in all</b> and <b>Follow in all</b> change every variation at once.</li>
+<li><b>Make independent</b> stops a variation following its parent. <b>More ▸ Follows</b> picks a different parent.</li>
+</ul>
+</article>
+
+<article id="all-blueprints" class="hp-art" data-topic>
+<h3>All blueprints, and which cards use which</h3>
+<p class="hp-sum"><b>All blueprints</b> shows every blueprint at once, drawn with a real card, with what each is used for.</p>
+<ul class="hp-list">
+<li>Each tile shows <b>in use</b> when cards use it, and buttons to <b>Edit</b>, <b>Use for this card</b>, <b>Use for the deck</b>, <b>Make a variation</b>, and <b>More</b> to rename, duplicate or delete. Filter with <b>Show blueprints for</b>: All, Fronts or Backs.</li>
+<li><b>Use for this card</b> changes only the selected card; other cards keep their design.</li>
+<li><b>Use for the deck</b> makes every card in the deck use it (or, for a back, print it on the back), except cards that chose their own.</li>
+<li>For one card, right-click it ▸ <b>Use blueprint</b> or <b>Use back</b>.</li>
+</ul>
+[[fig:cards-all-blueprints|All blueprints: four tiles, Card front, Card front variation, Card back (in use) and Classic fantasy, each drawn with the card Ruy López and each with Edit, Use for this card, Use for the deck and Make a variation.|Every blueprint, drawn with a real card.]]
+</article>
+
+<article id="blueprint-settings" class="hp-art" data-topic>
+<h3>Blueprint settings and default background</h3>
+<p class="hp-sum">Select nothing on the canvas to see the blueprint’s own settings.</p>
+<ul class="hp-list">
+<li><b>Name</b>, and how many cards (or decks, for a back) use it.</li>
+<li><b>Print size</b>: the <b>Card size</b>, <b>Corner radius</b>, <b>Bleed</b> and <b>Safe margin</b>. These come from the project’s game type and cannot be changed in the Cards tab yet.</li>
+<li><b>Default background</b>: <b>Choose a default…</b> picture for every card, and how it fits: <b>Cover — fill the bleed and crop</b>, <b>Contain — fit inside</b> or <b>Stretch</b>. A readout shows its resolution and warns when it is below the 300 dpi print minimum.</li>
+<li><b>Duplicate</b> makes a separate copy; <b>Delete</b> asks first, and undo brings it back.</li>
+</ul>
+</article>
+
+<h2 class="hp-group-h" id="g-cards-layers">Layers</h2>
+
+<article id="layers" class="hp-art" data-topic>
+<h3>Add layers to a blueprint</h3>
+<p class="hp-sum">A card is built from layers: text, pictures and shapes, listed on the left from top to bottom.</p>
+<ol class="hp-steps">
+<li>In <b>Blueprints</b>, pick a tool, or use <b>Layer ▸ Add</b>, the <b>+</b> beside <b>Layers</b>, or right-click the card ▸ <b>Add</b>.</li>
+<li>Click the card to place it, or drag to size it.</li>
+<li>Select it to edit it on the right: <b>Name</b>, its own settings, <b>Position and size</b>, <b>Appearance</b> and <b>Visibility</b>.</li>
+</ol>
+<table class="hp-table">
+<caption class="sr-only">Card tools</caption>
+<thead><tr><th scope="col">Tool</th><th scope="col">Key</th><th scope="col">Tip</th></tr></thead>
+<tbody>
+<tr><td>Select / Hand / Zoom</td><td><kbd>V</kbd> <kbd>H</kbd> <kbd>Z</kbd></td><td>Hold Space for the hand from any tool</td></tr>
+<tr><td>Text</td><td><kbd>T</kbd></td><td>Click to place, or drag to size</td></tr>
+<tr><td>Picture</td><td><kbd>I</kbd></td><td>Click or drag, then choose the file</td></tr>
+<tr><td>Rectangle / Ellipse</td><td><kbd>R</kbd> <kbd>O</kbd></td><td>⇧ for a square or circle</td></tr>
+<tr><td>Line / Arrow</td><td><kbd>L</kbd> <kbd>A</kbd></td><td>⇧ snaps to 15°</td></tr>
+<tr><td>Polygon / Star</td><td><kbd>G</kbd> <kbd>S</kbd></td><td>Set sides or points afterwards</td></tr>
+<tr><td>Pen</td><td><kbd>P</kbd></td><td>Click for points, drag to curve, Enter to finish</td></tr>
+</tbody>
+</table>
+<p class="hp-note-in">Position and size are in millimetres, measured from the card’s trim. Arrow keys nudge 1 mm, ⇧ arrows 0.1 mm.</p>
+</article>
+
+<article id="text-layers" class="hp-art" data-topic>
+<h3>Text: show each card’s own values</h3>
+<p class="hp-sum">A text layer can mix fixed words with fields, so “ATK” stays the same and the number changes on every card.</p>
+<ol class="hp-steps">
+<li>Select a text layer. Under <b>Content</b>, type fixed words, and choose <b>+ Add a field…</b> to insert a value such as the card’s name or cost.</li>
+<li>Choose <b>+ Add a symbol…</b> to put an icon in the text, such as a coin or a sword.</li>
+<li>The line under it says what this card shows: “Shows: ATK 3”, or “Shows nothing on this card”.</li>
+</ol>
+<p class="hp-tip"><b>Card numbers:</b> the fields <b>Card number</b> and <b>Cards in deck</b> print “3/12” without typing a number on every card.</p>
+<p class="hp-note-in">A text layer can have a <b>Background — moves with the text</b>: a box, pill or disc behind it, with fill and border, that grows with the words.</p>
+</article>
+
+<article id="text-style" class="hp-art" data-topic>
+<h3>Style text</h3>
+<p class="hp-sum">The <b>Text style</b> window (<kbd>⌘T</kbd>) styles one text or many at once.</p>
+<ul class="hp-list">
+<li><b>Typeface</b> (or <b>Import a font…</b>), <b>Size</b> (1.5–300 pt), <b>Weight</b>, <b>Align</b> and <b>Vertical</b> position, <b>Line height</b>, <b>All capitals</b> and <b>Letter spacing</b>.</li>
+<li><b>Colour</b>, an <b>Outline</b> around the letters, and a <b>Shadow</b>.</li>
+<li><b>When the text does not fit</b>: <b>Let it overflow</b>, <b>Shrink to fit</b> (with a smallest size), or shrink then trim. Shrunk or trimmed text shows a print warning so you notice.</li>
+</ul>
+<p class="hp-note-in">Select several texts and a change reaches all of them. If a weight of a font was never imported, a warning says which weight it will print in.</p>
+</article>
+
+<article id="expressions" class="hp-art" data-topic>
+<h3>Expressions: calculate and format values</h3>
+<p class="hp-sum">Inside text, anything between <code>{{ }}</code> is worked out for each card. Choose <b>Edit as text</b> under Content to type one.</p>
+<table class="hp-table">
+<caption class="sr-only">Expression examples</caption>
+<thead><tr><th scope="col">You type</th><th scope="col">The card shows</th></tr></thead>
+<tbody>
+<tr><td><code>{{ name }}</code></td><td>The card’s name</td></tr>
+<tr><td><code>ATK {{ attack }}</code></td><td>ATK 3</td></tr>
+<tr><td><code>{{ cardNumber }}/{{ cardTotal }}</code></td><td>3/12</td></tr>
+<tr><td><code>{{ cost &gt; 3 ? "Expensive" : "Cheap" }}</code></td><td>One word or the other</td></tr>
+<tr><td><code>{{ name | upper }}</code></td><td>The name in capitals</td></tr>
+<tr><td><code>{{ set | default("Base game") }}</code></td><td>The set, or “Base game” if empty</td></tr>
+<tr><td><code>{{ effects | truncate(80) }}</code></td><td>The first 80 characters</td></tr>
+<tr><td><code>{{ count | plural("card", "cards") }}</code></td><td>card or cards</td></tr>
+</tbody>
+</table>
+<ul class="hp-list">
+<li>Operators: <code>+ - * / %</code>, comparisons <code>&lt; &lt;= &gt; &gt;= == !=</code>, <code>&amp;&amp;</code>, <code>||</code>, <code>??</code> and <code>? :</code>. <code>+</code> also joins text.</li>
+<li>Formats, after a <code>|</code>: upper, lower, title, trim, round(n), floor, ceil, abs, pad(n, "0"), default(…), join(", "), length, first, truncate(n), plural(…), ordinal, repeat(n).</li>
+<li>Functions: min(), max(), round(), len(), concat(), if(condition, a, b).</li>
+<li>A mistake shows in red under Content, for example “Unclosed {{”, and stops the export until it is fixed, so a broken card never reaches the printer.</li>
+</ul>
+</article>
+
+<article id="show-when" class="hp-art" data-topic>
+<h3>Show a layer only on some cards</h3>
+<p class="hp-sum">A layer can appear only when a card’s values say so: a cost badge only on cards that cost something, a “Rare” banner only on rare cards.</p>
+<ol class="hp-steps">
+<li>Select the layer. Under <b>Visibility ▸ Only show when</b>, pick a field.</li>
+<li>Choose a comparison: <b>is</b>, <b>is not</b>, <b>is more than</b>, <b>is at least</b>, <b>is less than</b> or <b>is at most</b>, and a value.</li>
+<li>The line below says <b>Shown on this card</b> or <b>Hidden on this card</b>.</li>
+</ol>
+[[fig:cards-condition|The Flavour layer selected on the Ruy López card. Its Visibility section holds the rule moves is at least 2, and below it says Shown on this card. In the Layers list, Flavour shows an if tag.|A typed rule under <b>Only show when</b>. Layers with a rule show <b>if</b> in the list.]]
+<p>For more, choose <b>Write a rule</b> and type it:</p>
+<ul class="hp-list">
+<li><code>type == "Spell" &amp;&amp; cost &gt;= 3</code></li>
+<li><code>rarity == "Rare" || rarity == "Mythic"</code></li>
+<li><code>attack != null</code> (only when the card has an attack)</li>
+<li><code>!foil</code></li>
+</ul>
+<p class="hp-note-in">Layers with a rule show an <b>if</b> tag in the Layers list. A rule with a mistake shows the layer rather than hiding it, so nothing disappears by accident.</p>
+</article>
+
+<article id="hide-field" class="hp-art" data-topic>
+<h3>Hide one value on one card</h3>
+<p class="hp-sum">To leave a value off a single card without changing the design, select the card in <b>Deck</b> or <b>Table</b> and click the eye beside the field under <b>Values</b>. It says “Hidden on this card only”.</p>
+</article>
+
+<article id="symbols" class="hp-art" data-topic>
+<h3>Symbols in text</h3>
+<p class="hp-sum">Put icons inline, at text size: “Gain 2 [coin]”. Choose <b>+ Add a symbol…</b> under Content, or change a symbol with its own dropdown.</p>
+<ul class="hp-list">
+<li><b>Resources:</b> wood, stone, grain, ore, coin, gem, water drop, food, cloth, brick, oil, sheep.</li>
+<li><b>Terrain and places:</b> tree, mountain, hill, waves, dune, reed, snow, flame, road, house, tower, castle, mine, farm, anchor, bridge.</li>
+<li><b>Game:</b> sword, shield, heart, star, crown, chess pieces, card suits, poker chip, skull, flag, gear, book, flask, boot, eye and more.</li>
+</ul>
+</article>
+
+<article id="pictures" class="hp-art" data-topic>
+<h3>Pictures: the same on every card, or each card’s own</h3>
+<p class="hp-sum">A picture layer shows either one picture on every card (a frame, a logo) or each card’s own artwork.</p>
+<ol class="hp-steps">
+<li>Draw a picture layer with <kbd>I</kbd>, or drag a file onto the card.</li>
+<li>Under <b>Picture</b>, choose <b>Choose a picture</b> for the same picture everywhere, or <b>Each card’s own</b> and pick the picture field.</li>
+<li>Give each card its artwork in <b>Table</b>: select the card and choose <b>Choose image…</b>.</li>
+<li>Set the <b>Fit</b>, then drag inside the frame under <b>Framing</b> to choose what stays in view, with <b>Zoom</b>.</li>
+</ol>
+<ul class="hp-list">
+<li><b>Adjust and mask</b>: brightness, contrast, saturation, hue, black and white, flip, a tint, and a <b>Mask</b> that cuts the picture to a circle, hexagon, star, ticket, banner or any shape on the card.</li>
+<li>PNG, JPEG, GIF and WebP work. Pictures are copied into the project; aim for 300 dpi at their printed size.</li>
+</ul>
+</article>
+
+<article id="shapes" class="hp-art" data-topic>
+<h3>Shapes, colours and effects</h3>
+<p class="hp-sum">Rectangles, ellipses, polygons, stars, lines, arrows and pen paths, styled like a design app.</p>
+<ul class="hp-list">
+<li><b>Fill</b>: solid, linear or radial gradient (with presets), and a texture on top: halftone, stipple, lines, crosshatch, stripes, checker, burst, scales, grain, wood, stone, paper or vignette.</li>
+<li><b>Outline</b>: width, inside, centre or outside, dashed or dotted, line ends and corners.</li>
+<li><b>Corners</b>: a radius, or each corner its own. Polygons have sides; stars have points and depth; lines and arrows have arrowheads.</li>
+<li><b>Opacity</b> and <b>Blend mode</b>, and <b>Drop shadow</b>, <b>Inner shadow</b> and <b>Outer glow</b>.</li>
+<li>Combine shapes: <b>Unite</b>, <b>Minus front</b>, <b>Intersect</b> and <b>Exclude</b>. <b>Layer ▸ Combine with its background</b> joins a text with the shape behind it; <b>Separate into two layers</b> undoes that.</li>
+</ul>
+</article>
+
+<article id="arrange" class="hp-art" data-topic>
+<h3>Arrange, align, snap and guides</h3>
+<p class="hp-sum">Line things up exactly, on the card or with each other.</p>
+<ul class="hp-list">
+<li><b>Arrange</b>: bring to front (<kbd>⇧⌘]</kbd>), forward (<kbd>⌘]</kbd>), backward (<kbd>⌘[</kbd>), to back (<kbd>⇧⌘[</kbd>); align edges or centres; distribute three or more; match width or height; flip (<kbd>⇧H</kbd>, <kbd>⇧V</kbd>); group (<kbd>⌥⌘G</kbd>); lock and hide.</li>
+<li><b>Align to</b> the <b>Selection</b> or the <b>Card</b>. The <b>Align</b> (<kbd>⌥⌘A</kbd>) and <b>Dimensions</b> (<kbd>⌥⌘T</kbd>) windows stay open while you work.</li>
+<li><b>Snap</b> to guides, to other layers, or to the grid. Red smart guides show centres, edges and the safe margin as you drag.</li>
+<li><b>Rulers</b> (<kbd>⌥⌘R</kbd>): drag a guide off a ruler. Guides are saved with the blueprint. <b>Grid</b> (<kbd>⌘'</kbd>) has its own spacing; neither ever prints.</li>
+<li><b>Bleed</b> and <b>Safe area</b> show where the card is cut and where text is safe. <b>Lock ratio</b> keeps proportions while resizing.</li>
+</ul>
+</article>
+
+<h2 class="hp-group-h" id="g-cards-decks">Cards and decks</h2>
+
+<article id="card-data" class="hp-art" data-topic>
+<h3>Fill in your cards in the Table</h3>
+<p class="hp-sum">The <b>Table</b> lists every card, one row each. Type into it like a spreadsheet.</p>
+<ol class="hp-steps">
+<li>In <b>Cards</b>, choose <b>Table</b> (<kbd>⌥3</kbd>). Columns: the card, its <b>Blueprint</b>, its <b>Back</b> (blank uses the deck’s back), then your fields.</li>
+<li>Click a cell and type. Fields with a fixed list of values show a menu.</li>
+<li>Click a heading to sort; click again to reverse; once more to return to the deck’s order. Right-click a heading to hide a column in this table only.</li>
+<li>Use <b>Search every column…</b>: every word you type must appear somewhere in the row.</li>
+<li>Right-click a row for <b>New card above</b> or <b>below</b>, <b>Duplicate</b>, move and delete.</li>
+</ol>
+[[fig:cards-table|The Cards Table for the Openings deck: eight rows, Ruy López, Italian Game, Sicilian Defence, French Defence, Queen's Gambit, King's Indian, English Opening and King's Gambit, with columns for family, moves, the line and idea, and flavour.|One row per card. Switch on <b>Picture of each card</b> for thumbnails.]]
+<p class="hp-tip"><b>Paste from a spreadsheet:</b> copy cells in Excel, Numbers or Google Sheets and paste in the Cards tab. The spreadsheet import opens, already filled in. See <a href="#spreadsheet">Edit cards in a spreadsheet</a>.</p>
+<p class="hp-note-in">The fields themselves come from the game type. Adding or renaming fields is not in the app yet.</p>
+</article>
+
+<article id="add-cards" class="hp-art" data-topic>
+<h3>Add, duplicate and delete cards</h3>
+<ul class="hp-list">
+<li><b>Add a card</b> (<kbd>⇧⌘N</kbd>): give it a <b>Name</b> and a <b>Blueprint</b>. It goes into the deck you have open.</li>
+<li><b>Duplicate card</b> (<kbd>⌘D</kbd>) and <b>Delete card</b>. Undo brings either back.</li>
+<li>Right-click a card in a deck for <b>Take out of</b> the deck: it stays in the project, under <b>Not in any deck</b>.</li>
+</ul>
+</article>
+
+<article id="decks" class="hp-art" data-topic>
+<h3>Decks, copies and nesting</h3>
+<p class="hp-sum">Group cards into decks, set how many copies of each to print, and nest decks inside each other.</p>
+<ol class="hp-steps">
+<li>Choose <b>New deck</b>. Give it a <b>Name</b> and say <b>What is it for?</b>: Main deck, Market, Mission deck, Event deck, Starter deck, Encounter deck, Objective cards, Reference cards or Other. Starter and reference decks start at 4 copies.</li>
+<li>Choose its <b>Back</b>, and whether it starts empty or with another deck’s cards. Choose <b>Create deck</b>.</li>
+<li>Set copies of each card with <b>−</b> and <b>+</b> (0–99), or right-click ▸ <b>Set copies to</b>.</li>
+<li>To nest it, open the deck and set <b>Nest under</b>. Printing a deck also prints the decks inside it.</li>
+</ol>
+<ul class="hp-list">
+<li>Deck settings also hold a <b>Colour</b>, a <b>Default blueprint</b> for its cards, its <b>Back</b>, its card <b>Stock</b>, and <b>Notes</b> on how the deck is used.</li>
+<li>The Deck view shows the deck as a <b>Grid</b> of cards as they print or as a <b>List</b>, fronts or backs, sorted by table order or most copies.</li>
+</ul>
+</article>
+
+<article id="deck-stats" class="hp-art" data-topic>
+<h3>Deck statistics</h3>
+<p class="hp-sum">Open a deck with no card selected to see its <b>Statistics</b>.</p>
+<ul class="hp-list">
+<li>How many cards and how many unique ones, counting nested decks.</li>
+<li>A histogram for every number field, such as the cost curve, with the average, minimum and maximum.</li>
+<li>The share of each value in fields with a fixed list, such as card types.</li>
+<li><b>Repeated wording — candidate keywords</b>: phrases you keep writing that could become a keyword.</li>
+<li>A warning for cards that are also in another deck.</li>
+</ul>
+[[fig:cards-deck|The Deck view of the Openings deck: eight opening cards with their copies, front and back, and the deck's settings on the right, with statistics: a histogram of moves, the mix of families (open, semi-open, gambit, closed), and repeated wording such as gambit, pawn and centre.|Statistics update as you edit the cards.]]
+</article>
+
+<article id="card-backs" class="hp-art" data-topic>
+<h3>Card backs</h3>
+<p class="hp-sum">A back is a blueprint too. Each deck prints one back on all its cards, unless a card chooses its own.</p>
+<ol class="hp-steps">
+<li>Make a back: <b>New blueprint</b> with <b>Which side of the card</b> set to <b>Back</b>, perhaps from a starter.</li>
+<li>Give a deck its back in the deck’s settings, or right-click the deck ▸ <b>Use a different back</b>.</li>
+<li>For a single card, select it and change <b>Back blueprint</b> under <b>Faces</b>; <b>Use the deck’s back</b> undoes it.</li>
+</ol>
+<p class="hp-note-in">How backs line up when printing is chosen in <a href="#print-home">Print &amp; PDF ▸ Backs</a>.</p>
+</article>
+
+<article id="card-background" class="hp-art" data-topic>
+<h3>A background for one card</h3>
+<p class="hp-sum">Select a card and open <b>Background</b>: <b>Default</b> uses the blueprint’s default picture, <b>Its own…</b> gives this card a picture, and <b>None</b> leaves it plain. <b>Make it the default</b> promotes this card’s picture to the blueprint.</p>
+</article>
+
+<article id="card-grid" class="hp-art" data-topic>
+<h3>All cards as a grid</h3>
+<p class="hp-sum"><b>All cards as a grid</b> (<kbd>⌥⌘L</kbd>) shows every card at once: the fastest way to spot one that looks wrong.</p>
+<ul class="hp-list">
+<li>Filter by deck or by words, sort by deck order, name, type or cost, show fronts or backs, and set the size.</li>
+<li>A <b>!</b> marks a card that would stop the export.</li>
+<li>Arrows move, Shift extends, ⌘-click adds to the selection, Enter opens, and typing jumps to a card.</li>
+</ul>
+</article>
+
+<article id="cards-3d" class="hp-art" data-topic>
+<h3>See a card in 3D, on real card stock</h3>
+<p class="hp-sum">The <b>3D</b> view shows the card trimmed, with its thickness and edge, front and back.</p>
+[[fig:cards-3d|The Cards tab in 3D: the opening card Ruy López tilted in perspective, with the 3D settings on the right: standard 300 gsm stock, 0.32 millimetres thick, blue core, linen finish.|Drag to turn, scroll to zoom. A stack of 8 cards is 2.6 mm.]]
+<ul class="hp-list">
+<li><b>Stock</b>: Standard (300 gsm, blue core, linen), Premium (330 gsm, black core), Light (250 gsm), Playing-card (310 gsm), Plastic, or custom weight and thickness. The stock also sets how tall a stack of cards is in boxes and in 3D.</li>
+<li><b>Finish</b>: matte, satin, gloss, linen, holo foil or plastic. It changes the look only; you choose the real coating with your printer.</li>
+<li>Views: Perspective, Top, Left, Right (<kbd>1</kbd>–<kbd>4</kbd>), <b>Four views</b> (<kbd>Q</kbd>), and <b>Save a picture…</b> from the right-click menu.</li>
+</ul>
+</article>
+
+<article id="card-warnings" class="hp-art" data-topic>
+<h3>Print warnings on the card</h3>
+<p class="hp-sum">GameInventor checks every card as you design. Warnings sit beside the card, each with a <b>How to fix</b> link; blocking problems stop the export.</p>
+<table class="hp-table">
+<caption class="sr-only">Card warnings</caption>
+<thead><tr><th scope="col">Message</th><th scope="col">What to do</th></tr></thead>
+<tbody>
+<tr><td>Picture below 300 dpi</td><td>Use a larger picture. Below 150 dpi it prints visibly soft.</td></tr>
+<tr><td>Has no picture yet</td><td>Choose a picture, or delete the layer. It prints as a plain block.</td></tr>
+<tr><td>Picture missing (blocking)</td><td>Add the picture again.</td></tr>
+<tr><td>Text within 2 mm of the trim</td><td>Move it inside the safe area.</td></tr>
+<tr><td>Text does not fit / shrank to N %</td><td>Shorten the text, enlarge the box, or accept the smaller size.</td></tr>
+<tr><td>Text under 6 pt (under 4 pt blocks)</td><td>Make it larger; small type is hard to read.</td></tr>
+<tr><td>Card colour covers the background</td><td>Make the card colour see-through (<kbd>⇧⌘T</kbd>).</td></tr>
+<tr><td>Typeface not in this project (blocking)</td><td>Import the font, or pick another.</td></tr>
+<tr><td>Expression error (blocking)</td><td>Fix the <code>{{ }}</code> shown in red under Content.</td></tr>
+</tbody>
+</table>
+</article>
+
+<article id="spreadsheet" class="hp-art" data-topic>
+<h3>Edit cards in Excel, Numbers or Google Sheets</h3>
+<p class="hp-sum">Export your cards as a workbook, edit hundreds at once, and bring the changes back. Nothing changes until you confirm.</p>
+<ol class="hp-steps">
+<li>Open <b>Import &amp; Export</b> (<kbd>⌥⌘E</kbd>) and choose <b>Export a spreadsheet</b>. Pick an <b>Excel workbook</b> or <b>CSV files</b>.</li>
+<li>Edit the file. Keep the <b>ID</b> column: it is how GameInventor matches each row to its card. Add new rows with an empty ID.</li>
+<li>Choose <b>Import a spreadsheet</b> (<kbd>⇧⌘I</kbd>) and open the file.</li>
+<li>Read the list of changes. Cells that did not make sense are flagged before anything happens. Choose <b>Apply</b>.</li>
+</ol>
+[[fig:import-export|The Import and Export window over the Chess project with four choices: Export a spreadsheet, Import a spreadsheet, Print and PDF, and Images.|Spreadsheets for editing in bulk, PDFs for printing, images for everything else.]]
+<ul class="hp-list">
+<li>Columns with other names can be matched by hand during the import.</li>
+<li>Pictures can travel with the data in a <b>.zip</b> package.</li>
+<li>If the project changed after you exported, an older file never overwrites newer work: you are asked first.</li>
+<li>Google Sheets: paste the sheet’s link in the desktop app.</li>
+</ul>
+</article>

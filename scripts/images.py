@@ -33,6 +33,7 @@ COPY = re.compile(r'-(\d+)\.webp$')
 # How wide each kind of image is drawn, by class, matching site.css.
 # Images with neither a known class nor their own sizes get DEFAULT_SIZES.
 SIZES = {
+    'hp-img': '(max-width: 60rem) 100vw, 50rem',
     'slide-art': '(max-width: 52rem) 100vw, 44rem',
     'work-art': '(max-width: 40rem) 100vw, (max-width: 52rem) 50vw, 36rem',
 }

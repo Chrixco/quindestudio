@@ -1,0 +1,192 @@
+<h2 class="hp-group-h" id="g-board-start">Start a board</h2>
+
+<article id="new-board" class="hp-art" data-topic>
+<h3>Start a new board</h3>
+<p class="hp-sum">Begin from a game type that fills the board in for you, a blank grid, or a Pixel map or picture.</p>
+<ol class="hp-steps">
+<li>Open <b>Board</b> (<kbd>⌘2</kbd>). On an empty tab, or from <b>Board ▸ New board (game type)…</b>, choose how to start.</li>
+<li><b>Start from a game type</b>: Hex wargame, Square tactics, Dungeon tiles, Route network, Race track, Area control or Player mat. Set its few numbers, such as columns and rows, the number of rooms or territories, or players. Check the <b>Preview</b>; <b>Another layout</b> tries a different one.</li>
+<li><b>Blank grid</b>: give a name, the grid, columns, rows and cell size, then <b>Create the board</b>.</li>
+<li><b>From a Pixel map or image</b>: pick a map you drew in Pixel and choose <b>Make the board from this map</b>, or <b>Choose an image…</b> to trace over. The image sits at half strength and is never printed.</li>
+</ol>
+<p class="hp-note-in">When the board is made, a box lists the print sizes it fits. Every board is built in four steps along the top: <b>Grid</b>, <b>Map</b>, <b>Setup</b> and <b>Make</b> (<kbd>⌥1</kbd>–<kbd>⌥4</kbd>). 3D is a view of any step.</p>
+</article>
+
+<article id="grid" class="hp-art" data-topic>
+<h3>Choose the grid and the board size</h3>
+<p class="hp-sum">Step 1, <b>Grid</b>: the playable space and the physical board.</p>
+<ol class="hp-steps">
+<li>Pick a grid: <b>Hexagon</b> (pointy top), <b>Hexagon, flat top</b>, <b>Square</b>, <b>Brick</b>, or <b>None — freeform</b> to place things anywhere.</li>
+<li>Set the cell size under <b>Grid &amp; raster</b> on the right.</li>
+<li>In <b>Columns and rows</b>, choose the overall shape (Rectangle, Hexagon, Parallelogram or Triangle), the count, and which side stays put when you add or remove cells. Switch on <b>A1-style labels</b> if your game names cells. Confirm with <b>Apply grid changes</b>.</li>
+<li>In <b>Board</b>, size it from the grid with an even 10 mm margin, or type a width and height. Choose a fold: <b>Bi-fold — 2 panels</b>, <b>Quad-fold — 4 panels</b> or <b>Six-fold — 6 panels</b>, and the gutter kept clear of each fold.</li>
+</ol>
+<p class="hp-tip"><b>Removed a cell by mistake?</b> <b>Restore them</b> in Columns and rows brings back cells taken out of the board’s shape.</p>
+</article>
+
+<article id="ground" class="hp-art" data-topic>
+<h3>Set the ground and add a reference image</h3>
+<p class="hp-sum">The <b>Ground</b> is everything under the terrain: a colour, a gradient or a picture across the board and its bleed.</p>
+<ul class="hp-list">
+<li>Select the <b>Ground</b> row in Layers. For a picture, choose <b>Choose a picture…</b>, then how it covers the board: <b>Fill, cropping</b>, <b>Fit inside</b>, <b>Stretch</b>, or <b>Repeat as a texture</b> with a tile width and turn.</li>
+<li><b>Grid on the picture</b> chooses whether painted terrain or only outlines sit on top. A warning appears if the picture is too small to print at 300 dpi.</li>
+<li>To trace a sketch, use <b>Reference image ▸ Add a reference image</b> in the left rail. Only you see it: it is never printed or exported.</li>
+</ul>
+</article>
+
+<h2 class="hp-group-h" id="g-board-map">Paint the map</h2>
+
+<article id="board" class="hp-art" data-topic>
+<h3>Paint the terrain</h3>
+<p class="hp-sum">Step 2, <b>Map</b>, has three layers: <b>Terrain</b> (what each cell is), <b>Features</b> (what the rules use) and <b>Decoration</b> (what only looks nice).</p>
+<ol class="hp-steps">
+<li>Choose the <b>Terrain</b> layer and a tile under <b>Blueprints ▸ Tiles</b>, such as Stone, Water or Wall.</li>
+<li>Paint with <kbd>B</kbd>, draw a rectangle with <kbd>R</kbd> or a line with <kbd>L</kbd>, fill an area with <kbd>G</kbd>, erase with <kbd>E</kbd>. <kbd>[</kbd> and <kbd>]</kbd> change the brush size; <kbd>⌥</kbd>-click or <kbd>I</kbd> picks up a cell’s tile.</li>
+<li>Choose a <b>Brush shape</b>: <b>Round — rings of cells</b>, <b>Square — a block</b> or <b>Line — a straight run</b>.</li>
+</ol>
+[[fig:board-paint|The Board tab on step 2, Map: an 8 by 8 chessboard, 320 by 320 millimetres. Left: the Terrain, Features and Decoration layers and the tiles Light square and Dark square. Right: the Paint brush settings with size, shape, Only replace and Symmetry.|Two tiles, painted onto 64 cells.]]
+<h4>Brush options</h4>
+<ul class="hp-list">
+<li><b>Cell layer</b>: paint the <b>Terrain</b>, or an <b>Overlay</b> tile on top of it, a <b>Detail</b> mark (an icon), or a <b>Label</b> such as “Spawn”.</li>
+<li><b>Mix several tile blueprints</b>: paint a natural mixture, with a share for each tile. The same <b>Pattern number</b> always paints the same cells; <b>Another</b> tries a new one.</li>
+<li><b>Only replace</b> one tile, <b>Only on empty cells</b>, and <b>Never overwrite overlays</b> keep the brush from spoiling work you have done.</li>
+<li><b>Symmetry</b>: <b>Mirror left–right</b>, <b>Mirror up–down</b>, or <b>Turn into equal parts</b> (×2, ×3 …). <b>Click a cell…</b> sets the centre. The dashed axes are never printed.</li>
+</ul>
+</article>
+
+<article id="tile-blueprints" class="hp-art" data-topic>
+<h3>Make and edit tile blueprints</h3>
+<p class="hp-sum">A tile blueprint is what one cell can be: its look, how it meets its neighbours, and what it means in the rules. Change it once and every cell painted with it changes.</p>
+<ol class="hp-steps">
+<li>In <b>Blueprints ▸ Tiles</b>, choose <b>Add a tile</b> (<b>+</b>): <b>New tile from scratch</b>, <b>Tile from the starters</b>, or <b>Tile from my library</b>. Double-click a tile to open its settings.</li>
+<li>Select the tile to edit it on the right: <b>Name</b> and <b>Icon</b>; a <b>Pattern</b> that keeps tiles apart in greyscale; <b>Artwork</b> drawn in every cell; <b>Background and outline</b>; a <b>Fill effect</b>; and symbols scattered in each cell.</li>
+<li>Under <b>Variety from cell to cell</b>, turn each cell’s picture a different way or use another picture for some cells, so a forest does not look stamped.</li>
+<li>Under <b>Where it meets other tiles</b>, set the transition, which tile lies on top (<b>Priority</b>), how far it reaches, and a <b>Shore</b> line, for water meeting land.</li>
+<li>Under the rules, set <b>Passable</b>, <b>Movement cost</b>, <b>Defence</b>, <b>Blocks vision</b>, and its height in a 3D print. <b>Add a property…</b> for anything else your game needs: a number, yes or no, a word, a choice, or a resource it yields. Tick <b>On tile</b> to print it.</li>
+</ol>
+[[fig:board-tile-blueprint|The tile blueprint Light square open on the right: New variation, Paint with it, Save to my library, its name, background and outline, a fill effect switch, and a grid of icons.|Double-click a tile to open its settings.]]
+<ul class="hp-list">
+<li>Right-click a tile for <b>Select all cells of it</b>, <b>Paint with it</b> and <b>Make a variation</b>. A variation follows its original except where you change it; <b>Inherit all</b>, <b>Own all</b> and <b>Make independent</b> decide how much.</li>
+<li><b>Save to my library</b> keeps a tile to reuse in other projects; <b>Update from library</b> brings later changes in.</li>
+</ul>
+</article>
+
+<article id="select-cells" class="hp-art" data-topic>
+<h3>Select cells and change them</h3>
+<p class="hp-sum">Select cells with <b>Cells</b> (<kbd>C</kbd>), the <b>Wand</b> (<kbd>W</kbd>) or the <b>Lasso</b> (<kbd>Q</kbd>), then change them together.</p>
+<ul class="hp-list">
+<li><b>Select</b> menu: Select all, <b>Deselect</b>, <b>Invert</b> (<kbd>⇧⌘I</kbd>), <b>Grow</b> and <b>Shrink</b> by one ring (<kbd>=</kbd> and <kbd>−</kbd>), <b>Select similar</b>, or every cell of one tile.</li>
+<li>Flip or rotate the selection, or <b>Fill with a pattern or noise…</b>: a checker or stripes of two tiles, or noise with a share and blob size.</li>
+<li>In the Cells panel: erase, rotate and flip, <b>Keep when regenerating</b> (locks the cells), put them in a territory, <b>Save as blueprint</b> (<kbd>⇧⌘B</kbd>), duplicate, copy, or remove them from the board’s shape.</li>
+<li>Select one cell to give it its own <b>Overlay</b>, a printed <b>Label</b>, and its own properties.</li>
+</ul>
+</article>
+
+<article id="regions" class="hp-art" data-topic>
+<h3>Territories and resources</h3>
+<p class="hp-sum">Group cells into named territories, and say what each part of the map produces.</p>
+<ol class="hp-steps">
+<li>Choose the <b>Region</b> tool (<kbd>F</kbd>), pick a region under <b>Paint into</b> (or <b>New region</b>), and paint its cells. <kbd>⌥</kbd> paints cells out of any region.</li>
+<li>For a whole map, <b>Split board into territories</b> (2–60), or <b>Generate ▸ Split into N territories</b>.</li>
+<li>Under <b>Resources</b>, <b>Add a resource</b> with a name, abbreviation, colour and icon. Tiles yield resources through their properties; <b>Map yield</b> totals what the board produces.</li>
+</ol>
+</article>
+
+<article id="edges" class="hp-art" data-topic>
+<h3>Rivers, roads and walls</h3>
+<p class="hp-sum">Draw along the edges between cells with the <b>River, road, wall</b> tool (<kbd>D</kbd>).</p>
+<ul class="hp-list">
+<li><b>River</b>: crossing costs one extra move, unless a road bridges it.</li>
+<li><b>Road</b>: moving along it costs one.</li>
+<li><b>Wall</b>: cannot be crossed.</li>
+<li>Drag along cell edges to draw. Starting a drag on an existing one removes it.</li>
+</ul>
+</article>
+
+<article id="features" class="hp-art" data-topic>
+<h3>Zones, tracks, routes, markers and card slots</h3>
+<p class="hp-sum">The <b>Features</b> layer holds what your rules refer to.</p>
+<ul class="hp-list">
+<li><b>Zone</b> (<kbd>O</kbd>): a rectangle, ellipse or polygon area with a name, value, unit and capacity. <b>Add field</b> stores anything else the game reads.</li>
+<li><b>Track</b> (<kbd>J</kbd>): a score or race track. Set the steps, numbering, a <b>Closed loop</b>, start and finish labels, branches, and <b>Special spaces</b>.</li>
+<li><b>Route</b> (<kbd>P</kbd>): click two zones to link them; hold <kbd>⌥</kbd> on the second to make it one-way.</li>
+<li><b>Marker</b> (<kbd>K</kbd>): a <b>Start position</b> (numbered), Objective, Spawn, Shop, Hazard or plain marker, with a player, icon and colour.</li>
+<li><b>Card slot</b> (<kbd>S</kbd>): click for one slot or drag for a row. It can show the deck’s back faintly, so players know what goes there.</li>
+</ul>
+</article>
+
+<article id="decoration" class="hp-art" data-topic>
+<h3>Decoration: text, shapes, pictures, legend, compass</h3>
+<p class="hp-sum">The <b>Decoration</b> layer is what makes the board look finished.</p>
+<ul class="hp-list">
+<li>Tools: <b>Text</b> (<kbd>T</kbd>), <b>Shape</b> (<kbd>U</kbd>), lines and <b>arrows</b> (<kbd>A</kbd>), polygon, star, pen, and a paint <b>Brush</b> (<kbd>Y</kbd>) with its eraser (<kbd>X</kbd>).</li>
+<li>From the <b>Tools</b> menu: <b>Add a picture…</b>, <b>Add a legend</b> (it lists your tiles, resources, markers and edges, and updates as you paint), <b>Add a compass rose</b> (simple, classic or ornate) and <b>Add a scale bar</b>.</li>
+<li><b>Arrange</b> orders, aligns, distributes, groups (<kbd>⌥⌘G</kbd>), locks and hides elements.</li>
+</ul>
+</article>
+
+<article id="group-blueprints" class="hp-art" data-topic>
+<h3>Group blueprints: save a room, a forest or a castle and place it again</h3>
+<p class="hp-sum">Paint something once, save it as a blueprint, and stamp copies that update when you change the original.</p>
+<ol class="hp-steps">
+<li>Select cells or elements and choose <b>Save selection</b> (<kbd>⇧⌘B</kbd>). Or choose <b>+</b> beside <b>Blueprints</b> ▸ <b>New group blueprint…</b> and start from <b>Terrain — a group of tiles</b>, <b>Features</b>, <b>Decoration</b>, <b>A shape</b>, <b>A file</b> (SVG, DXF, STL or OBJ), <b>A new tile blueprint</b> or <b>A variation of another blueprint</b>.</li>
+<li>The blueprint opens in its own tab. Draw it, then <b>Place on the board</b>.</li>
+<li>To place more, choose the <b>Blueprint</b> tool (<kbd>N</kbd>), pick the blueprint, and click the board. <kbd>R</kbd> turns it, <kbd>F</kbd> flips it, <kbd>Esc</kbd> stops.</li>
+<li>Edit the blueprint later (right-click ▸ <b>Edit</b>); when you close it, <b>Save and update</b> changes every placed copy.</li>
+</ol>
+[[fig:board-new-blueprint|The New blueprint window on the Board tab: start from Terrain — a group of tiles, Features, Decoration, A shape, A file, A new tile blueprint, or A variation of another blueprint.|Groups can hold terrain, features or decoration.]]
+<ul class="hp-list">
+<li>Every copy is listed under <b>Placed on this board</b>, marked <b>Up to date</b> or <b>Blueprint changed</b>. <b>Update</b> brings a copy in line (keeping your edits if you choose); <b>Apply to blueprint</b> sends a copy’s edits back; <b>Save as variation</b> keeps them as a new blueprint; <b>Unlink</b> keeps the cells but stops following.</li>
+<li><b>Copy</b> a blueprint and <b>Paste</b> it into another project’s Blueprints. <b>View ▸ All blueprints</b> shows them all, with where each is used.</li>
+</ul>
+</article>
+
+<article id="generate" class="hp-art" data-topic>
+<h3>Generate a map and check its balance</h3>
+<p class="hp-sum">Let GameInventor lay out terrain for you, fairly, then check that every start position has the same chances.</p>
+<ol class="hp-steps">
+<li>Choose <b>Generate ▸ Generate terrain…</b>.</li>
+<li>Pick a <b>Symmetry</b>: none, a half turn for 2 players, mirrors, or turns for 3, 4 or 6 players (depending on the grid).</li>
+<li>Set <b>Clumping</b> from Scattered to Large regions, and a weight for each tile under <b>Mix</b>.</li>
+<li>Choose <b>Generate</b>. The same <b>Seed</b> always makes the same map; <b>New seed</b> makes another. Cells set to <b>Keep when regenerating</b> are left alone, and with cells selected only they change.</li>
+<li><b>Scatter</b> spreads markers or overlays evenly, at least a set number of cells apart.</li>
+<li>Place start positions with the Marker tool, then open <b>Generate ▸ Balance report</b>: what each start can reach and yield in a number of moves, and how far the starts are from each other.</li>
+</ol>
+<p class="hp-tip"><b>Measure</b> (<kbd>M</kbd>) shows movement range or line of sight from a cell, on screen only.</p>
+</article>
+
+<h2 class="hp-group-h" id="g-board-setup">Set up and make</h2>
+
+<article id="setup" class="hp-art" data-topic>
+<h3>Setup: where the components start</h3>
+<p class="hp-sum">Step 3, <b>Setup</b>, puts decks, tokens and dice in their places. The Play tab lays the table from it. Setup is never printed.</p>
+<ol class="hp-steps">
+<li>Open <b>Setup</b>. The panel <b>What goes where</b> lists your components and the <b>Places on this board</b>: card slots, and zones and markers with a name.</li>
+<li>Choose <b>Match by name</b> to get suggestions, then <b>Apply</b>. Or set each place by hand.</li>
+<li>For each place, choose the layout (<b>All in one pile</b> or <b>Side by side, in rows</b>), face up or down, and how many are shown.</li>
+<li>Check <b>Needs attention</b>. In 3D, <b>Fit problems</b> shows anything that does not fit in red.</li>
+</ol>
+</article>
+
+<article id="board-make" class="hp-art" data-topic>
+<h3>Make: print the board, as tiles, or in 3D</h3>
+<p class="hp-sum">Step 4, <b>Make</b>, is the physical product. A board can have several outputs at once: choose <b>Add an output</b>.</p>
+<ul class="hp-list">
+<li><b>Folding board</b> or <b>Printed mat</b>: <b>Export PDF…</b> writes a print-ready PDF with bleed and fold lines. <b>Fit to…</b> resizes the cells to fit a standard product.</li>
+<li><b>Print &amp; play</b>: splits the board across A4 or Letter pages that join by <b>Overlap</b> or <b>Glue tabs</b>, with <b>Cut between cells</b> and an <b>Assembly map first</b> that names each page.</li>
+<li><b>Printed tiles</b>: die-cut tiles, <b>One per cell</b>, in <b>Blocks</b>, in hex <b>Flowers</b>, or pieces you draw. Options for unpainted cells, <b>Puzzle edges</b>, bleed and <b>CMYK for a print shop</b>. A layout file is written beside the PDF.</li>
+<li><b>3D</b> outputs: board pieces, tiles, a <b>3D folding board</b> with pin hinges, a <b>socket board</b> for loose tiles, or <b>hex clusters</b>. Export 3MF with colours or STL, one file per kind of tile with counts, optional magnets, and a parts list.</li>
+</ul>
+[[fig:board-outputs|The Make step with the Add an output window over the chessboard: printed mat, folding board, printed tiles and print and play; 3D board pieces, 3D tiles, 3D folding board, 3D socket board and 3D hex clusters. The folding board is quad-fold, with numbered panels.|One board, several ways to make it.]]
+<p class="hp-tip"><b>Set up your 3D printer first.</b> Under <b>Printer profile</b>, set the bed and the steepest overhang, then print the <b>Calibration coupon</b>, read it, and choose <b>Use these</b>. Each element can also print <b>Flat</b>, <b>Raised</b> or <b>Cut</b>.</p>
+</article>
+
+<article id="board-3d" class="hp-art" data-topic>
+<h3>See and edit the board in 3D</h3>
+<p class="hp-sum"><b>View ▸ 3D view</b> (<kbd>⌥0</kbd>) or <b>Window ▸ 3D preview window</b> shows the board as it will be made.</p>
+<ul class="hp-list">
+<li>Open and close a folding board, play the fold, or pull the parts <b>Apart</b>.</li>
+<li>Edit in 3D: paint, erase, fill, and <b>Raise</b>, <b>Lower</b> or <b>Flatten</b> cells for terrain height.</li>
+<li><b>View ▸ Cell coordinates</b>, <b>Coastlines</b> and <b>Route lines</b> help while you work; none of them print.</li>
+</ul>
+</article>
