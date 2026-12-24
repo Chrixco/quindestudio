@@ -63,7 +63,7 @@
 
 /* Features: one idea per screen */
 .gi-feature { padding-block: var(--s7) var(--s6); text-align: center; overflow: hidden; }
-.gi-kicker { margin: 0 0 var(--s2); font-weight: 700; font-size: var(--t1); letter-spacing: -0.02em; }
+.gi-kicker { margin: 0 auto var(--s2); font-weight: 700; font-size: var(--t1); letter-spacing: -0.02em; }
 .gi-feature h2 {
   font-size: clamp(var(--t3), 6.6vw, var(--t4)); line-height: 0.98; letter-spacing: -0.045em;
   max-width: 16ch; margin: 0 auto var(--s3);
@@ -146,3 +146,28 @@
   .gi-play-c { width: 4.236rem; height: 4.236rem; }
 }
 .gi-media:not(:has(figcaption)) .gi-pp { bottom: var(--s2); }
+
+/* A switch between views of one feature (paper or 3D printer, and so on).
+   Without the script every view shows, one after another, under its own label. */
+.gi-switch {
+  display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem;
+  margin: 0 auto var(--s4); padding: 0.25rem; border: 2px solid var(--ink); border-radius: 999px;
+}
+.gi-switch[hidden] { display: none; }
+.gi-switch button {
+  border: 0; border-radius: 999px; padding: 0.55rem 1.15rem; min-height: 2.75rem;
+  background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+.gi-switch button:hover { background: color-mix(in srgb, var(--ink) 14%, transparent); }
+.gi-switch button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+.gi-switch button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.gi-view + .gi-view { margin-top: var(--s5); }
+.gi-js-tabs .gi-view + .gi-view { margin-top: 0; }
+.gi-view-h { margin: 0 0 var(--s3); font-size: var(--t1); }
+.gi-js-tabs .gi-view-h { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.gi-view .gi-sub { margin-bottom: var(--s4); }
+.gi-media img { aspect-ratio: auto; background: #10141c; }
+@media (prefers-reduced-motion: reduce) { .gi-switch button { transition: none; } }
+.gi-make { margin-top: var(--s6); }
+.gi-make-h { margin: 0 auto var(--s3); font-size: clamp(var(--t2), 3.6vw, var(--t3)); letter-spacing: -0.035em; line-height: 1.05; max-width: 20ch; }

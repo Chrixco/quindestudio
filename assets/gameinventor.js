@@ -77,6 +77,38 @@
     document.addEventListener('visibilitychange', function () { if (document.hidden) hold(); });
   });
 
+  /* Switches: one view at a time, as tabs (arrow keys move between them) */
+  $$('[data-views]').forEach(function (box, n) {
+    var bar = box.querySelector('.gi-switch'), views = $$('.gi-view', box);
+    if (!bar || views.length < 2) return;
+    var tabs = $$('button', bar);
+    box.classList.add('gi-js-tabs'); bar.hidden = false;
+    var show = function (i, focus) {
+      tabs.forEach(function (t, k) {
+        var on = k === i;
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        t.tabIndex = on ? 0 : -1;
+        views[k].hidden = !on;
+        if (!on) $$('video', views[k]).forEach(function (v) { v.pause(); });
+      });
+      if (focus) tabs[i].focus();
+    };
+    tabs.forEach(function (t, k) {
+      var id = 'gi-v' + n + '-' + k;
+      t.id = id + '-t'; views[k].id = id;
+      t.setAttribute('role', 'tab'); t.setAttribute('aria-controls', id);
+      views[k].setAttribute('role', 'tabpanel'); views[k].setAttribute('aria-labelledby', id + '-t');
+      t.addEventListener('click', function () { show(k); });
+      t.addEventListener('keydown', function (e) {
+        var j = { ArrowRight: k + 1, ArrowLeft: k - 1, Home: 0, End: tabs.length - 1 }[e.key];
+        if (j === undefined) return;
+        e.preventDefault(); show((j + tabs.length) % tabs.length, true);
+      });
+    });
+    bar.setAttribute('role', 'tablist');
+    show(0);
+  });
+
   /* Feature loops: play in view, pause out of view; a button to stop them (WCAG 2.2.2) */
   var loops = $$('video[data-loop]');
   var paused = new WeakMap();
