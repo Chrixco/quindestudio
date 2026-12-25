@@ -79,7 +79,7 @@ TEMPLATE_HEAD = """<!doctype html>
 <meta name="twitter:image" content="https://quindestudio.com/assets/og-gameinventor.jpg">
 <link rel="stylesheet" href="/assets/site.css?v=38">
 <link rel="stylesheet" href="/assets/gihelp.css?v={v}">
-<script src="/assets/project.js?v=37" defer></script>
+<script src="/assets/project.js?v=38" defer></script>
 <script src="/assets/gihelp-index.js?v={iv}" defer></script>
 <script src="/assets/gihelp.js?v={v}" defer></script>
 </head>

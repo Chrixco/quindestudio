@@ -176,7 +176,7 @@
 .gi-nav-in { display: flex; align-items: center; gap: var(--s3); }
 .gi-nav .gi-nav-name { flex: none; letter-spacing: -0.02em; }
 .gi-nav ul {
-  flex: 1 1 auto; min-width: 0; padding-inline: 1rem;
+  position: relative; flex: 1 1 auto; min-width: 0; padding-inline: 1rem;
   -webkit-mask-image: linear-gradient(to right, transparent, #000 1rem, #000 calc(100% - 1rem), transparent);
   mask-image: linear-gradient(to right, transparent, #000 1rem, #000 calc(100% - 1rem), transparent);
 }
