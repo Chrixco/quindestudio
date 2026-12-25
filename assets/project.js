@@ -12,12 +12,21 @@
     var links = $$('.subnav a');
     if (!links.length || !('IntersectionObserver' in window)) return;
     var map = {};
-    links.forEach(function (a) { var s = $(a.getAttribute('href')); if (s) map[s.id] = a; });
+    links.forEach(function (a) {
+      var h = a.getAttribute('href') || '';
+      if (h.charAt(0) !== '#' || h.length < 2) return;
+      var s = document.getElementById(h.slice(1)); if (s) map[s.id] = a;
+    });
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting && map[e.target.id]) {
           links.forEach(function (a) { a.removeAttribute('aria-current'); });
-          map[e.target.id].setAttribute('aria-current', 'true');
+          var cur = map[e.target.id], bar = cur.closest('ul');
+          cur.setAttribute('aria-current', 'true');
+          if (bar && bar.scrollWidth > bar.clientWidth) {
+            bar.scrollTo({ left: cur.parentNode.offsetLeft - (bar.clientWidth - cur.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' });
+          }
         }
       });
     }, { rootMargin: '-35% 0px -60% 0px' });
